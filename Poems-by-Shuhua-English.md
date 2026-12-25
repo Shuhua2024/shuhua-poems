@@ -114,7 +114,7 @@ And found I cannot even do something as simple as laughing
 
 ---
 
-## ## The Road Not Chosen （未选择的路）
+## The Road Not Chosen （未选择的路）
 
 Growing up, the idea drilled into me was that the road goes to the left
 They all said going right was wrong
