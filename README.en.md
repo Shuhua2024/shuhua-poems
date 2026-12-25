@@ -6,6 +6,8 @@ Poems written under the pen name "Shuhua", translated from Chinese.
 
 This collection holds 45 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
 
+Read online (Chinese / English switch): https://shuhua2024.github.io/shuhua-poems/
+
 Read the full collection: [Poems by Shuhua](Poems-by-Shuhua-English.md).
 
 ## Contents
