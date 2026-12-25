@@ -6,6 +6,8 @@
 
 全文见 [《书华诗稿》](书华诗稿.md)。
 
+English translation: [Poems by Shuhua](Poems-by-Shuhua-English.md).
+
 ## 目录
 
 1. 未选择的路

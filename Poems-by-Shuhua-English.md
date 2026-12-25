@@ -1,0 +1,796 @@
+# Poems by Shuhua
+
+Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 45 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
+
+---
+
+## The Road Not Chosen （未选择的路）
+
+Growing up, the idea drilled into me was that the road goes to the left
+They all said going right was wrong
+The road to the right is pain, is poverty, is hunger
+So from childhood I listened to them
+And walked to the left
+As I got older
+I slowly found the road to the left too full of happiness, beauty and hope
+And I noticed this
+But there was a time
+When I met someone who had chosen the road to the right
+When I saw him
+He carried no suffering or backwardness
+I asked him: why did you choose the road to the right, isn't that road poor?
+He looked at me and let out a long, meaningful sigh
+I began to doubt
+Are the people walking left really happy and fulfilled?
+I slowly began to look up everything about the road to the right
+But the more I learned, the more I found
+The road to the left is full of lies, cover-ups, bans, and self-righteousness
+I wavered
+But I had already walked onto this road, I cannot change it
+I also long for the right, I tried to walk toward the right
+But I was pulled back again
+They stood there saying I had betrayed them
+Who are they, and what is the road to the right?
+Maybe I don't understand, but my belief has already changed
+I have already walked one fifth of the road to the left
+I began to add bricks and tiles to the road to the left
+But I did not feel proud because of happiness
+I have to work because the rest of the road I must pave myself
+Not because I want to pave it and feel proud
+Maybe I don't understand
+But on a chance occasion I looked at the people who walked the road to the right
+They are also paving roads
+But why is there always light in their eyes
+I cannot get a word in with them
+Later I learned, the roads they pave take very little
+And their rest time is longer
+I felt envious
+So I asked the person who made me choose the road to the left back then
+He ignored me
+And made me pave even more bricks
+I stopped talking
+Maybe I have no right to speak
+Water drops falling from the leaves of the tree beside me after a night of rain
+Hit me in the eyes
+I cannot tell if it is water or tears
+The words I wanted to say were covered by the autumn wind blowing past
+Sweat froze in the October cold wind
+Sticking to my skin
+I saw those who chose the same road as me back then
+I wanted to warn them
+But I could no longer speak
+And so I lost the ability to speak for good
+
+2026.10.19 Shuhua
+
+---
+
+## Autumn Leaves (Untitled) （秋叶）
+
+Autumn leaves rustle, the street is full of yellow,
+Meeting again, remembering the past, emptiness and loneliness.
+Before we could say goodbye, autumn is already over,
+Night rain, a lone shadow grows long,
+Suddenly entering the bleak evening wind.
+Eyes looking at the mountains, snow covering the cold,
+Turning back, as if seeing a warm, bright face,
+In the sea of people, in a sudden moment.
+Firecrackers fall with ash, covering the steps,
+At midnight I regret that I did not greet it with you.
+The one I think of, night after night, weeps softly,
+The crying is masked outside, breaking the empty sky with sound.
+Listening, cicadas chirp everywhere,
+The setting sun, the quiet forest, still has leftover sound.
+Parting is easy, meeting again is hard,
+The past leaves only a broken leaf in my arms.
+
+Shuhua
+
+---
+
+## Youth (Prose, Untitled) （青春）
+
+My youth is full of bitterness and sourness, yet looking back it was vast and surging. The times are developing, people are also aging, and gradually growing up I found this world is not like what I fantasized about in school. This fucked-up life fills the whole street, coldness and selfish desire fill people's hearts. We really want to change it but find we are powerless, the dust of violence and world-weariness is breathed into everyone's lungs, we want to live well, without worries.
+
+As a child I looked forward to winter, I like snow and also hate snow. Heavy snow buries all good and evil, and what covers it is only humanity's simplest expectation. Winter is as brief as a night-blooming cereus, like my stinking, moldy youth. I cannot remember how many winters I have lived through, compared to the heat of midsummer it instead makes me calmer. Summer has no fireworks, winter has no one I want to see, dreaming my own pathetic, pitiful grand dream, I hope I am buried in winter, so cold it feels like not being alive, parading dreamily in the sky, and in the end falling into the dust with the equally pathetic snow,
+
+---
+
+## Buried in Snow （雪藏）
+
+The curtain is dyed with cold snow, desolate and cool, raising a hand to hold it, it melts and dies at once
+Raising my head, the wind carries me into the rain, the ginkgo as if buried and hidden in snow
+
+2026.12.9 Shu
+
+---
+
+## Four in the Morning, Still Awake (Untitled) （夜更四时）
+
+Deep in the night at four, my mind is not yet asleep, sitting on a wooden chair, half a cigarette burning
+Day after day with no rest, in the fierce heat sweat slides into my eyes
+Ten thousand catties press on my body, suffering unspoken, tired and powerless, hating the night
+Clutching tightly the few coins of my wages, running toward a life of firewood, rice, oil and salt
+
+2026.7.8 Shuhua
+
+---
+
+## Breaking a Willow Branch （折柳）
+
+Jade night, a dreamland, mist and tender feelings,
+With the cold at midnight, keeping company with the empty brightness.
+Lush thatched cottage, plain frost and ice,
+Spring comes, breaking a willow branch, sighing over parting and falling.
+
+2023.7.10 Shuhua
+
+---
+
+## First Meeting (Untitled) （初逢）
+
+First meeting, spending the night in a figure from a painting, plain eyes never allowed a deep gaze
+A slight smile, staring, cold as needles, secretly sending amorous glances, timidly stained with dust
+Looking at each other, cherishing the time, where is it now? Questioning myself, telling false from true
+Flowers in a mirror, the moon on water, at first plain and dim, the traces of the tide scattered, nowhere to be found
+
+2025.9.19 Written in Shaanxi
+
+---
+
+## Evening Scene in Spare Time (Untitled) （余时暝景）
+
+The evening scene in my spare time, which I drown in, because I was not yet restless, this is the scene that startled me in my childhood, I watch the waves of crows in the sky and the spreading crimson slowly merging, the red glow hangs between sky and earth, making the shining light sink and fall.
+
+2023.5.29 Shuhua
+
+---
+
+## Inside the Moving Train... （行驶的列车里……）
+
+Inside the moving train...
+Yellowed seats
+Dim lights
+A rusted carriage
+Tired people on the seats
+Looking at the dark, misty mountains outside the window
+Sinking into a silent emptiness
+Also filled with a stale smell
+From time to time someone walks past
+No need to pay much attention...
+"Wahaha"
+A baby's cheerful voice is so piercing in the silent carriage
+An adult beside it scolds angrily
+Below, someone is whispering
+Not knowing what they are saying
+And won't pay much attention either
+The train enters a tunnel
+The people watching the scenery lose their mood
+Wind blows from somewhere
+Slapping against my skin
+The sound in the tunnel is so loud
+It can cover all sounds
+The windows become bright again
+Silence sweeps over the whole carriage again...
+
+2023.9.30 Shuhua
+
+---
+
+## A Body Lying Limp There (Untitled) （躯体瘫软在那里）
+
+A body lying limp there
+Not knowing whose it is
+Even a materialist would collapse in this place
+I feel that shell being decomposed
+Motionless
+The blood has drained dry
+The organs are decomposed by the earth
+No one knows what happened before this
+Flying insects begin to clean up this thing that has already passed away
+I feel nauseous
+Dry heaving is my body's protection for me
+I seem to smell a rotten stench
+But I am not sure
+It could also be that someone didn't wash their socks yesterday
+The cracked skin is just like this land
+At the broken places you can clearly see the white skull
+Time just passes like this
+Is no one going to deal with him?
+I raised the question
+"He" is no longer "he"
+What returns to nature is it
+What chose to do this is also it
+The food chain is only carrying out the task it was meant to carry out
+Until even the skin is gnawed away completely
+Leaving a mess
+Full of black blood, dried from plasma
+And those white bones not immediately digested by nature
+He is dead
+I also decide not to linger
+Having appreciated the birth, aging, sickness and death of nature
+I also wonder what he was thinking in his head before he died
+Maybe despair
+Maybe helplessness
+No one can say for sure
+He once had a complete life too
+At least that is what I would think
+I looked at it
+Watching it finish the last process of life
+I should go too
+That place that calls itself "I"
+I don't know what is ahead either
+Maybe reincarnation, maybe nothingness
+Finishing the last cigarette
+I find my blurred arm cannot touch anything either
+I gave a bitter laugh
+And found I cannot even do something as simple as laughing
+"I" then disappeared
+2026.10.21 Shuhua
+
+---
+
+## The Night Before Mid-Autumn (Untitled) （中秋前夜）
+
+The night before Mid-Autumn, half the night, I come to know
+Bright eyes, as if in the middle of words, everything comes late
+Parting, turning over and over, when will we meet again
+Crossing again, meeting autumn, falling on cold branches
+2026.5.22 Shuhua
+
+---
+
+## Cherry Tree Slope (Untitled) （樱树坡道）
+
+On the cherry tree slope I remember our meeting, tears again and again, how can they reflect the moon's face
+Even with this parting, still walking on firmly, a thin stream flowing long is also like a dream
+2025.9.25 Written in Shaanxi
+
+---
+
+## Autumn Leaves Fall to Dust (Untitled) （秋叶落尘）
+
+Autumn leaves fall to dust and rise with the wind
+Letting the cold pierce through iron clothes
+2023.11.24
+
+---
+
+## Empty Clouds, Light Feet (Untitled) （空云轻足）
+
+Empty clouds, light feet, the wind blows soft,
+The vast wilderness at dusk, the gentle sun is warm.
+Deep among the scattered stars, a sigh over this life,
+I face the bright sky, half a moon remaining.
+2023.4.25 Shuhua.
+
+---
+
+## Pink Evening Glow (Untitled) （粉红色的霞光）
+
+The pink evening glow,
+Sprinkles its last tenderness onto this noisy world,
+That beam of light,
+Washes away all the sins of the human world,
+It makes this world seem unreal.
+Under this kind of scenery,
+People are especially vague and ethereal,
+Tall buildings merge into one with it,
+So beautiful it is impossible to resist,
+The sky at that moment becomes the main character,
+It leaves amid people's sighs,
+Until the dark night.
+The evening glow is the purest thing in this world,
+It purifies people's hearts,
+It makes this world no longer monotonous,
+For this beautiful scenery,
+It is nature's salvation for mankind.
+2023.4.27 Shuhua
+
+---
+
+## I Think at Night (Untitled) （吾在夜思）
+
+I think at night
+Do you know
+My thoughts go mad for you
+Do you not know
+All that I love in this life
+I offer to you
+I can only think of you and say
+"I ask you, in this life, will we grow old together or not"
+2022.4.19
+
+---
+
+## Leaning on a Sleepless Head (Untitled) （依未眠头）
+
+Leaning on a sleepless head, bright eyes, the moon
+These words can be offered, a ringing farewell
+Gazing, can you wither on the branch
+Crystal water, a veil, to send off the parting
+2022.4.25
+
+---
+
+## Drinking Water (Untitled) （饮水）
+
+Drinking water
+Three thousand sorrows
+Thinking of you is the harvest
+My heart sinks but does not rest
+Learning a craft, for what
+Putting pen down, three words
+Afraid you will find hardship hard to share the weight
+A vast body, spirit scattered, gathering in
+Light then heavy
+Heavy then unbearable
+Frightened eyes leave the most loved
+Weeping without end, thus dust
+Faintly, wood, three parts
+Leaning, when will there be roots
+Sighing, no result, then longing and serving
+Waking and sleeping, eyes sending feelings to her
+If you stay with me for a lifetime
+I will surely accompany you to the very end
+2022.4.2
+
+---
+
+## Who Knows the Sunset (Untitled) （日落谁知）
+
+Who knows the sunset rises from the east,
+Shining on the buildings of the earth, five blessings, heroes.
+Sharp radiance is rejected beyond the layers,
+Why should the fortune of living beings be loyalty?
+2022.3.9
+
+---
+
+## A Thousand Evenings, All Well (Untitled, screenshot did not show the full text) （千夕大好）
+
+A thousand evenings, all well, the Yellow River and mountains
+Asking myself, this life is not plain and dull
+Sweaty eyes lost, the lantern slide burns
+Weeping water, today hard to forget, hard to return
+A thousand years
+2021.11.4…
+
+---
+
+## The Body Is Warm (Untitled) （身体是热的）
+
+The body is warm,
+But the heart is cold.
+Loving you is real,
+But toward me it is false.
+The moon is beautiful,
+Looked at too long, it is full of holes.
+Dreams are joyful,
+Meeting you is sorrowful.
+You are lovely,
+Now you are cold.
+2021.12.15
+4:54
+
+---
+
+## She Thinks （她想）
+
+Watching from afar and respecting her,
+Long without speaking,
+Because I fear poverty, and she was raised in wealth.
+Not knowing why,
+I go and then stop.
+Month after month, unable to sleep in peace,
+My heart is tired,
+Her beautiful face is out of reach.
+If I could embrace her,
+Only then could my heart be at ease.
+I also beg for ten minutes of eye contact,
+Where can I go?
+Year after year I sing of melancholy and sorrow,
+Words hurt people, carrying mourning cries.
+I do not know,
+Wandering, thinking in a daze.
+[She Thinks]
+Wang
+
+---
+
+## Crabapple Spring （棠春）
+
+In a troubled world, flowers before the courtyard gate,
+Closed and quiet, shy of the moon, empty and false.
+Closing the door, light rain falls, today's sleet,
+The crabapple is beautiful and lovely, inviting spring down.
+[Crabapple Spring]
+Wang
+
+---
+
+## Rain and Dew, Misty （雨露蒙）
+
+Rainy and overcast, outside the mountains, cold in the wind,
+Fog accompanies rain and dew, watching the clock.
+The mountain peak is half covered, finely misty,
+In the forest, the road is muddy, wet behind my feet.
+"Rain and Dew, Misty"
+
+---
+
+## Rain Pattering Outside the Eaves (Untitled) （檐外雨潺潺）
+
+Rain pattering outside the eaves, autumn night all over Chang'an
+2026.8.12
+
+---
+
+## Two, Only Two
+
+Two, Only Two
+Quiet as if remembering a short meeting, words and tears drift by the window, the house is cold
+Smoke curls and drifts, filling the room with remnants, putting down the pen to end, the meaning not yet exhausted
+2026.5.4 Written in Chang'an
+
+---
+
+## Osmanthus Shaking Its Leaves (Untitled) （桂花摇叶）
+
+Osmanthus shaking its leaves, rhyming on the branch tips, stroking old traces, a young man's journey
+Suddenly turning back, autumn is already late, this hesitation, sorrow tracing back to my eyes
+2025.10.8 Written in Shaanxi
+
+---
+
+## Leaning Hair Toward You (Untitled) （依发朝君）
+
+Leaning hair toward you, wearing white clothes
+Startled from a dream, chair feet on the pavilion platform
+A lonely pen, half a verse, tears wet my clothes
+Singing alone, cloud sorrow, wind fluff is cold
+2023.3.31 Shuhua
+
+---
+
+## Sick, Yet Embracing the Moon (Untitled) （病却揽月）
+
+Sick, yet embracing the moon, looking from high up
+Everyone hopes for a talented young man
+Lost and blurred, in the end still cold on four walls
+Waking in a daze, leaving wind, eyes green and murky
+2023.12.2 Shuhua.
+
+---
+
+## Untitled （无题）
+
+"Untitled"
+Hung up the phone
+Slowly walked toward the windowsill
+The dark, misty mountain is like an upside-down cloud
+It lost its peak
+Became as light and soft as a cloud
+Fine rain is fearfully dodging the rain
+Afraid of falling into the sea
+Hidden among the crowd...
+My thoughts are pulled back to reality by a piercing horn
+I did not immediately become anxious
+Just quietly closed the window
+Wanting to look at that mountain again
+Turning back to look there again
+What mountain is there
+Only building after building, tall towers
+Downstairs the horn sounds again
+Like a brief wail
+Filling every corner of the room...
+2023.11.10 Shuhua
+
+---
+
+## The Twenty-First of the Eleventh Month (Untitled) （拾壹月廿壹）
+
+The twenty-first of the eleventh month, wind desolate, I improvise this verse
+Drunk already, a man gone mad
+I am already drunk
+People gone, the building empty
+Drunk with friends in the street
+Bitterly trapped in this world, not talking of madness
+Cold and lonely people often suffer, walking short
+The bright moon shines on the branch tips
+Forgetting myself, a man walks, the sky is desolate and cold
+2023.11.4 Shuhua
+
+---
+
+## Teacher (Untitled) （老师）
+
+Teacher
+He is a homeroom teacher
+But he does not seem to like this position
+Shuttling back and forth between two classes
+Forcing himself to squeeze out a stiff smile
+For him
+It seems like torment
+Smiling at others is already the norm
+It will not last too long
+In his eyes there is a loneliness that cannot be put into words
+And I have never seen him with anyone as company
+He always wears a plain, monotonous coat
+Walking in the crowded crowd
+Walking neither fast nor slow
+As if feeling the loneliest freedom
+Rather than running unbridled on the wilderness
+He still chooses to walk alone
+Out of place, head lowered in thought
+Melancholy eyes revealing stillness
+And no one will care...
+Bleak fine rain
+Knocking down withered yellow leaves
+A vague, ethereal night
+Losing all color
+At this moment loneliness has already become freedom
+Fine rain under the moonlight
+Also screaming mercilessly
+Come, wash away this loneliness
+Until dawn
+2023.10.11 Shuhua
+
+---
+
+## Meeting Spring, Looking Back at a Sky Full of Red Evening Glow (Untitled) （逢春望却满红夕）
+
+Meeting spring, looking back at a sky full of red evening glow
+By the river, remembering from afar, hiding my hometown
+Willow branches rise slanting with the wind
+Mud kicked up, its fishy smell enters my throat and nose
+2026.5.21
+
+---
+
+## Five Sorrows Under the March Flowers (Untitled) （三月花之下五愁）
+
+Five sorrows under the March flowers
+Straight in the night, the sky wandering on its own
+Empty streets, clouds entering, a heart full of sorrow
+Together in the spring wind, on my own brow
+Shuhua
+
+---
+
+## The Starry Sky Is Not Like It Used to Be (Untitled) （星空不再像之前那样了）
+
+The starry sky is not like it used to be
+The glowing eyes have a little less brightness
+But more of it is still the chill that loneliness brings me
+I turned on the music
+Piano sounds like a thin stream flowing long rang by my ears
+I slowly merged into one with the notes being played
+"Calm"
+Only calm
+The piano's soothing melody fell
+Striking the soul inside my heart
+The song played to two minutes and twenty-five seconds
+Confusion surged into my heart like a tide
+Facing the bright eyes of the starry sky, I actually felt like a drop in the ocean
+I felt a trace of wetness at the corner of my eye
+The evening wind dried my eye sockets
+Blew away my obsession with this sky
+So I went on with the journey
+Human personal feelings seem so fragile here
+The piano sound slowly faded away
+Calmly facing loss and regret
+2026.5.11 Written in Chang'an, Shuhua
+
+---
+
+## A Little Something Today (Untitled) （今天的一点）
+
+A little something today,
+I did not sleep,
+I did not write a poem to shock the world,
+Ink dried up, inkstone cold
+Here in Shaanxi the neon lights are still on,
+Someone is walking slowly in the alley.
+Lying in bed,
+My head has no inspiration.
+I have seen many people and many things,
+But I just don't know what kind of words and verses to use to tell their
+Stories.
+I hope I can have more inspiration,
+To comfort this lonely soul of mine.
+2023.10.28 Shuhua
+
+---
+
+## The Moonlight Is Beautiful （月色真美）
+
+The moonlight is beautiful
+In a humble house, gazing far at the clear jade plate, a clear window, foggy lamps, shadows lose their color
+This scene should be frozen for a moment, the night full of stars shining into the long river
+2025.9.26 Written in Shaanxi
+
+---
+
+## Burn （焚）
+
+Burn
+
+Sorrow has already sunk into smoke
+Buried at the end, between tall buildings
+Scattered clouds abandon the stars
+Powerless, sinking and falling between sky and earth
+Sorrowing for the world, burning oneself to death
+Opening my eyes
+Looking at the dark sky, scattered stars
+Mixed feelings, many and tangled
+Pathetic
+Pathetic
+2023.11.1 Shuhua
+
+---
+
+## My Life Is Not as Bright and Beautiful as Other People's (Untitled) （我的生活不像别人的那么光鲜亮丽）
+
+My life is not as bright and beautiful as other people's
+Three years of junior high, for me, were just an instant
+Pessimistic, melancholy, muddling through in a daze
+Seeming to have seen through all the philosophy of life
+The poems I wrote are already countless
+Even despising the meaning of life
+Then, after a whole year of contact with anime
+The beauty in anime made me envious
+It let me see a life I had never had before
+It brought a share of color into my black life
+I will not blame it
+Anime has unknowingly become a part of my life
+Making me feel a kind of spiritual warmth
+Last year I finished watching the masterpiece Clannad
+It made me re-examine life even more
+Either keep living a black, monotonous life
+Or go and welcome colorful, splendid things that cannot be touched
+I chose the latter
+I will be grateful for the outlook on life anime brought me
+Grateful to Kyoto Animation's Clannad and K-On!
+For letting me feel the real life and youth I never had
+I will forever love everything I have
+2024.10.25
+
+---
+
+## They Envy the Rich People's Splendor and Wealth (Untitled) （她们羡慕着富人的荣华富贵）
+
+They envy the rich people's splendor and wealth
+Sighing over their own goal-having decadence
+All looking sideways, discriminating against poor people's embarrassment
+Heavy makeup to cover up their own hypocrisy
+2024.3.15 Shuhua
+
+---
+
+## I Have Always Been a Rather Pessimistic Person (Untitled) （吾自来是个比较悲观的人）
+
+I have always been a rather pessimistic person
+Toward certain things and environments...
+Their twisted understanding of life values
+Some people's numbness toward the withering of life
+Just like that group of people a hundred years ago
+Eyes without spirit.
+I do not understand
+And I also feel they are pathetic
+Pathetic.
+They have no condemnation of conscience at all
+They only know that today they met a few amusements again
+In a few days they will forget.
+Toward everything before my eyes I feel a deep powerlessness
+But what can be done
+I can only helplessly face all of this
+2024.1.28 Shuhua
+
+---
+
+## Losing （失去）
+
+Losing
+I open my hands
+To touch the thing most familiar to me
+But no matter what, I cannot touch it
+After quieting down
+I try hard to think
+But it is blurred and strange
+I open my eyes
+Close them again
+And find I have gradually forgotten
+But no matter what, I cannot remember
+Gradually I find
+I have already forgotten
+More accurately speaking
+I have also lost that thing at the same time
+I anxiously go frantic
+Making me unable to sleep in peace
+Gradually turning into sorrow to occupy my heart
+I want to escape from this reality
+...
+When I come back to myself
+What remains is only emptiness
+2023.12.24
+
+---
+
+## Tethered （羁）
+
+Tethered
+
+Mistakenly staining plain paper,
+Ink splashing onto jade.
+A tethered bird longs for its old forest,
+A pond fish thinks of its old abyss.
+The cold of the house chilled my heart, yet
+Knowing, I curl up from the night nest.
+Suddenly,
+Lying down, not startled.
+2023.8.10 Shuhua
+
+---
+
+## Words Lying in a Late Studio （晚斋卧词）
+
+Words lying in a late studio
+Pouring jade tower liquid, filling the wine cups
+Exhausting my eyes with worried sighs, then taking them back again
+Spring flowers and autumn moon, when will they end
+On branch tips, cold snow, a lone eye
+Wind stops, dust is fragrant, flowers are already gone
+Sun setting, tired of combing my hair
+2023.9.20 Shuhua
+
+---
+
+## Fear （惊恐）
+
+Back then, for me
+They were my faith
+I would defend them with my life
+Even if they did many wrong things
+I would whitewash them too
+Who doesn't make mistakes
+
+But as time went on
+I learned of different things
+Happening nakedly
+In my student days
+And even in my parents' era
+And I found I had known nothing at all
+
+My age grows bit by bit
+The people I know
+And things, more and more
+My thinking grows more and more active
+I long for something to prove it
+I used many means to learn the facts
+Not one-sided talk
+
+I gradually discovered
+The thing I believed in
+Was collapsing bit by bit
+
+The first time I cursed them out loud
+It was not relief
+It was fear
+
+I always thought
+The thing I believed in was sacred
+Even inviolable
+But I gradually discovered
+Actually they are just fucking ordinary people
+Sucking our blood
+Doing shady things
+Pulling connections, taking money to get things done
+
+They are no longer the thing I one-sidedly understood
+Really, it is different now
+
+A person cannot be an idealist
+Or being overturned by reality will hurt too much
+
+2026.12.26 Shuhua
