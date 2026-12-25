@@ -12,7 +12,7 @@
 
 *人不能是理想主义，不然被现实推翻会很疼的。*
 
-[在线翻看 · 中英切换](https://shuhua2024.github.io/shuhua-poems/) ｜ [全文](书华诗稿.md) ｜ [English](README.en.md)
+[在线翻看 · 中英切换](https://shuhua2024.github.io/shuhua-poems/) ｜ [English](README.en.md)
 
 </div>
 
@@ -21,6 +21,8 @@
 现收 **四十五篇**，原文照录，不改字句。小本子上共 **一百四十首**，慢慢续。
 
 从 2021 年写到 2026 年：写景，写情，写路，写夜班，写一个普通人怎么活。
+
+[读全文 →](书华诗稿.md)
 
 ## 目录
 
