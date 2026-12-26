@@ -1,6 +1,6 @@
 # Poems by Shuhua
 
-Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 45 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
+Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 46 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
 
 ---
 
@@ -223,6 +223,44 @@ A person cannot be an idealist
 Or being overturned by reality will hurt too much
 
 2026.12.26 Shuhua
+
+## Putting On My Headphones (Untitled) （戴上耳机）
+
+Putting on my headphones
+Lying there
+My body has stopped thinking
+Maybe it never needed to think
+The signals from my left ear and right ear secrete dopamine in my brain
+Now there is nothing worth moving my organs for
+Like being dead
+Suddenly I remember I still have a cigarette unfinished
+But I cannot move
+My body is frozen there
+Like a statue that never moves
+If only it really were like that
+The retina has lost its original use in the dark night
+It seems I could never see in the first place
+My arms are trying to contract
+To hold my chest
+But they still stay there, motionless
+As if someone hammered nails into them there
+The blood that flows out becomes wood pulp
+Flowing into other withered trees
+The bones are also taken away and given another meaning
+I don't know
+In my mind a torrential rain is falling
+As if someone is crying
+Something is clasped over and under my lips
+The words of comfort I cannot say
+Trying to open my mouth feels like begging it to see me
+I no longer try to open my mouth either
+Maybe I should close my eyes too
+But they are still open
+I don't care about any of this anymore
+
+2026.9.30 Chang'an
+
+---
 
 ## Teacher (Untitled) （老师）
 
