@@ -262,6 +262,18 @@ I don't care about any of this anymore
 
 ---
 
+
+## Youth (Untitled)
+
+Youth has no Insta360
+No 4K60 frames either
+Years from now, remembering again
+Only that green and blurry memory remains
+
+26.6.16
+
+---
+
 ## Teacher (Untitled) （老师）
 
 Teacher
