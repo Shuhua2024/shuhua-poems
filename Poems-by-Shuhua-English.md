@@ -848,3 +848,29 @@ Why should the fortune of living beings be loyalty?
 2022.3.9
 
 ---
+
+## Thinking of the Milky Way at Night (Untitled)
+
+At night I think of the Milky Way, the starry sky forgets its brown.
+My thoughts pour into the white-cloud river, threads joining the clothes of youth.
+2022.1.6
+
+---
+
+## Chang'an, an Old Home (Untitled)
+
+Chang'an, an old home, no path through the human world
+The wind is so enchanting, under the night no one knows
+2021.12.23
+
+---
+
+## Autumn Title
+
+At Yulou the night fills the wine cups,
+All I see is sorrow, sighing, then gathered back.
+Sitting in Zhongnan, searching for the years,
+Far and dim, the stars decide the autumn.
+2023.8.25
+
+---

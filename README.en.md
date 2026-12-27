@@ -18,7 +18,7 @@
 
 ---
 
-This collection holds **47 pieces**, kept as they were written. The notebook holds **140 poems** in total; more will be added over time.
+This collection holds **50 pieces**, kept as they were written. The notebook holds **140 poems** in total; more will be added over time.
 
 Written from 2021 to 2026: scenery, love, roads, night shifts, and how an ordinary person lives.
 
@@ -80,3 +80,6 @@ Written from 2021 to 2026: scenery, love, roads, night shifts, and how an ordina
 Shuhua · 2021 — 2026
 
 </div>
+48. Thinking of the Milky Way at Night (Untitled)
+49. Chang'an, an Old Home (Untitled)
+50. Autumn Title
