@@ -1,9 +1,8 @@
 # Poems by Shuhua
 
-Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 46 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
+Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 51 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
 
 ---
-
 
 ## Untitled （无题）
 
@@ -224,6 +223,8 @@ Or being overturned by reality will hurt too much
 
 2026.12.26 Shuhua
 
+---
+
 ## Putting On My Headphones (Untitled) （戴上耳机）
 
 Putting on my headphones
@@ -261,7 +262,6 @@ I don't care about any of this anymore
 2026.9.30 Chang'an
 
 ---
-
 
 ## Youth (Untitled)
 
@@ -418,6 +418,42 @@ I want to escape from this reality
 When I come back to myself
 What remains is only emptiness
 2023.12.24
+
+---
+
+## Smile （微笑）
+
+Smile
+What sweeps over him is not bitterness
+Nor is it loneliness
+But the melancholy that experience has brought
+Perhaps no one will care what he is thinking right now
+He is only a speck of dust in the crowd
+What he receives
+Is only the drizzle after the storm
+When he looks at others through his own eyes
+He feels that he himself is the pitiful one
+What he receives
+Naturally becomes oppressive
+The joyful atmosphere does not blend with his melancholy
+Yet he has no choice but to face this loneliness
+So he decides to change himself
+Using his lonely humor and that barely noticeable smile
+To cover up his loneliness
+He does not lack hope for the world
+Watching the people around him, cheerful and full of passion
+The powerlessness of his inferiority
+Presses down until he cannot breathe
+He will never raise his head in a crowd
+Facing an unfamiliar place
+Anxious and at a loss
+Facing unfamiliar people
+Not daring to look them in the eye and speak
+We are only one insignificant bird in the flock
+No one will care how this bird lives
+But that bird
+Will care very much...
+2023.10.23 Shuhua
 
 ---
 
