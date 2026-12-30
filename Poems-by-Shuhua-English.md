@@ -1,6 +1,6 @@
 # Poems by Shuhua
 
-Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 51 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
+Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 52 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
 
 ---
 
@@ -223,6 +223,14 @@ Or being overturned by reality will hurt too much
 
 2026.12.26 Shuhua
 
+---
+
+## History Too Long, and Too Short （历史太长又太短）
+
+China's history is too long, too long for one book to hold it all;
+China's history is too short again — a few words are enough to sum up these 5,000 years of feudal rule.
+
+2026.12.31 Shuhua
 ---
 
 ## Putting On My Headphones (Untitled) （戴上耳机）
