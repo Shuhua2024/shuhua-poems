@@ -56,7 +56,7 @@ It can cover all sounds
 The windows become bright again
 Silence sweeps over the whole carriage again...
 
-2023.9.30 Shuhua
+2023.09.30 Shuhua
 
 ---
 
@@ -267,7 +267,7 @@ Maybe I should close my eyes too
 But they are still open
 I don't care about any of this anymore
 
-2026.9.30 Chang'an
+2026.09.30 Chang'an
 
 ---
 
@@ -278,7 +278,7 @@ No 4K60 frames either
 Years from now, remembering again
 Only that green and blurry memory remains
 
-26.6.16
+2026.06.16
 
 ---
 
@@ -358,7 +358,7 @@ So I went on with the journey
 Human personal feelings seem so fragile here
 The piano sound slowly faded away
 Calmly facing loss and regret
-2026.5.11 Written in Chang'an, Shuhua
+2026.05.11 Written in Chang'an, Shuhua
 
 ---
 
@@ -397,7 +397,7 @@ Day after day with no rest, in the fierce heat sweat slides into my eyes
 Ten thousand catties press on my body, suffering unspoken, tired and powerless, hating the night
 Clutching tightly the few coins of my wages, running toward a life of firewood, rice, oil and salt
 
-2026.7.8 Shuhua
+2026.07.08 Shuhua
 
 ---
 
@@ -470,7 +470,7 @@ Will care very much...
 The curtain is dyed with cold snow, desolate and cool, raising a hand to hold it, it melts and dies at once
 Raising my head, the wind carries me into the rain, the ginkgo as if buried and hidden in snow
 
-2026.12.9 Shu
+2026.12.09 Shu
 
 ---
 
@@ -491,14 +491,14 @@ In a few days they will forget.
 Toward everything before my eyes I feel a deep powerlessness
 But what can be done
 I can only helplessly face all of this
-2024.1.28 Shuhua
+2024.01.28 Shuhua
 
 ---
 
 ## Rain Pattering Outside the Eaves (Untitled) （檐外雨潺潺）
 
 Rain pattering outside the eaves, autumn night all over Chang'an
-2026.8.12
+2026.08.12
 
 ---
 
@@ -506,7 +506,7 @@ Rain pattering outside the eaves, autumn night all over Chang'an
 
 Osmanthus shaking its leaves, rhyming on the branch tips, stroking old traces, a young man's journey
 Suddenly turning back, autumn is already late, this hesitation, sorrow tracing back to my eyes
-2025.10.8 Written in Shaanxi
+2025.10.08 Written in Shaanxi
 
 ---
 
@@ -514,7 +514,7 @@ Suddenly turning back, autumn is already late, this hesitation, sorrow tracing b
 
 On the cherry tree slope I remember our meeting, tears again and again, how can they reflect the moon's face
 Even with this parting, still walking on firmly, a thin stream flowing long is also like a dream
-2025.9.25 Written in Shaanxi
+2025.09.25 Written in Shaanxi
 
 ---
 
@@ -525,10 +525,10 @@ A slight smile, staring, cold as needles, secretly sending amorous glances, timi
 Looking at each other, cherishing the time, where is it now? Questioning myself, telling false from true
 Flowers in a mirror, the moon on water, at first plain and dim, the traces of the tide scattered, nowhere to be found
 
-2025.9.19 Written in Shaanxi
+2025.09.19 Written in Shaanxi
 
 
-2025.9.19, written in Shaanxi
+2025.09.19, written in Shaanxi
 
 ---
 
@@ -537,7 +537,7 @@ Flowers in a mirror, the moon on water, at first plain and dim, the traces of th
 The moonlight is beautiful
 In a humble house, gazing far at the clear jade plate, a clear window, foggy lamps, shadows lose their color
 This scene should be frozen for a moment, the night full of stars shining into the long river
-2025.9.26 Written in Shaanxi
+2025.09.26 Written in Shaanxi
 
 ---
 
@@ -547,7 +547,7 @@ The night before Mid-Autumn, half the night, I come to know
 Bright eyes, as if in the middle of words, everything comes late
 Parting, turning over and over, when will we meet again
 Crossing again, meeting autumn, falling on cold branches
-2026.5.22 Shuhua
+2026.05.22 Shuhua
 
 ---
 
@@ -557,7 +557,7 @@ Meeting spring, looking back at a sky full of red evening glow
 By the river, remembering from afar, hiding my hometown
 Willow branches rise slanting with the wind
 Mud kicked up, its fishy smell enters my throat and nose
-2026.5.21
+2026.05.21
 
 ---
 
@@ -566,7 +566,7 @@ Mud kicked up, its fishy smell enters my throat and nose
 Two, Only Two
 Quiet as if remembering a short meeting, words and tears drift by the window, the house is cold
 Smoke curls and drifts, filling the room with remnants, putting down the pen to end, the meaning not yet exhausted
-2026.5.4 Written in Chang'an
+2026.05.04 Written in Chang'an
 
 ---
 
@@ -608,7 +608,7 @@ With the cold at midnight, keeping company with the empty brightness.
 Lush thatched cottage, plain frost and ice,
 Spring comes, breaking a willow branch, sighing over parting and falling.
 
-2023.7.10 Shuhua
+2023.07.10 Shuhua
 
 ---
 
@@ -618,7 +618,7 @@ Sick, yet embracing the moon, looking from high up
 Everyone hopes for a talented young man
 Lost and blurred, in the end still cold on four walls
 Waking in a daze, leaving wind, eyes green and murky
-2023.12.2 Shuhua.
+2023.12.02 Shuhua.
 
 ---
 
@@ -633,7 +633,7 @@ Bitterly trapped in this world, not talking of madness
 Cold and lonely people often suffer, walking short
 The bright moon shines on the branch tips
 Forgetting myself, a man walks, the sky is desolate and cold
-2023.11.4 Shuhua
+2023.11.04 Shuhua
 
 ---
 
@@ -649,7 +649,7 @@ The cold of the house chilled my heart, yet
 Knowing, I curl up from the night nest.
 Suddenly,
 Lying down, not startled.
-2023.8.10 Shuhua
+2023.08.10 Shuhua
 
 ---
 
@@ -659,7 +659,7 @@ They envy the rich people's splendor and wealth
 Sighing over their own goal-having decadence
 All looking sideways, discriminating against poor people's embarrassment
 Heavy makeup to cover up their own hypocrisy
-2024.3.15 Shuhua
+2024.03.15 Shuhua
 
 ---
 
@@ -731,7 +731,7 @@ Asking myself, this life is not plain and dull
 Sweaty eyes lost, the lantern slide burns
 Weeping water, today hard to forget, hard to return
 A thousand years
-2021.11.4…
+2021.11.04…
 
 ---
 
@@ -739,7 +739,7 @@ A thousand years
 
 The evening scene in my spare time, which I drown in, because I was not yet restless, this is the scene that startled me in my childhood, I watch the waves of crows in the sky and the spreading crimson slowly merging, the red glow hangs between sky and earth, making the shining light sink and fall.
 
-2023.5.29 Shuhua
+2023.05.29 Shuhua
 
 ---
 
@@ -749,7 +749,7 @@ Empty clouds, light feet, the wind blows soft,
 The vast wilderness at dusk, the gentle sun is warm.
 Deep among the scattered stars, a sigh over this life,
 I face the bright sky, half a moon remaining.
-2023.4.25 Shuhua.
+2023.04.25 Shuhua.
 
 ---
 
@@ -772,7 +772,7 @@ It purifies people's hearts,
 It makes this world no longer monotonous,
 For this beautiful scenery,
 It is nature's salvation for mankind.
-2023.4.27 Shuhua
+2023.04.27 Shuhua
 
 ---
 
@@ -786,7 +786,7 @@ All that I love in this life
 I offer to you
 I can only think of you and say
 "I ask you, in this life, will we grow old together or not"
-2022.4.19
+2022.04.19
 
 ---
 
@@ -796,7 +796,7 @@ Leaning on a sleepless head, bright eyes, the moon
 These words can be offered, a ringing farewell
 Gazing, can you wither on the branch
 Crystal water, a veil, to send off the parting
-2022.4.25
+2022.04.25
 
 ---
 
@@ -820,7 +820,7 @@ Sighing, no result, then longing and serving
 Waking and sleeping, eyes sending feelings to her
 If you stay with me for a lifetime
 I will surely accompany you to the very end
-2022.4.2
+2022.04.02
 
 ---
 
@@ -830,7 +830,7 @@ Leaning hair toward you, wearing white clothes
 Startled from a dream, chair feet on the pavilion platform
 A lonely pen, half a verse, tears wet my clothes
 Singing alone, cloud sorrow, wind fluff is cold
-2023.3.31 Shuhua
+2023.03.31 Shuhua
 
 ---
 
@@ -856,7 +856,7 @@ Looking at the dark sky, scattered stars
 Mixed feelings, many and tangled
 Pathetic
 Pathetic
-2023.11.1 Shuhua
+2023.11.01 Shuhua
 
 ---
 
@@ -879,7 +879,7 @@ Spring flowers and autumn moon, when will they end
 On branch tips, cold snow, a lone eye
 Wind stops, dust is fragrant, flowers are already gone
 Sun setting, tired of combing my hair
-2023.9.20 Shuhua
+2023.09.20 Shuhua
 
 ---
 
@@ -889,7 +889,7 @@ Who knows the sunset rises from the east,
 Shining on the buildings of the earth, five blessings, heroes.
 Sharp radiance is rejected beyond the layers,
 Why should the fortune of living beings be loyalty?
-2022.3.9
+2022.03.09
 
 ---
 
@@ -897,7 +897,7 @@ Why should the fortune of living beings be loyalty?
 
 At night I think of the Milky Way, the starry sky forgets its brown.
 My thoughts pour into the white-cloud river, threads joining the clothes of youth.
-2022.1.6
+2022.01.06
 
 ---
 
@@ -915,6 +915,6 @@ At Yulou the night fills the wine cups,
 All I see is sorrow, sighing, then gathered back.
 Sitting in Zhongnan, searching for the years,
 Far and dim, the stars decide the autumn.
-2023.8.25
+2023.08.25
 
 ---
