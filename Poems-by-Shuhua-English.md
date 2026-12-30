@@ -589,7 +589,7 @@ The setting sun, the quiet forest, still has leftover sound.
 Parting is easy, meeting again is hard,
 The past leaves only a broken leaf in my arms.
 
-Shuhua
+2026.07.29 Shuhua
 
 ---
 
@@ -697,7 +697,7 @@ Closed and quiet, shy of the moon, empty and false.
 Closing the door, light rain falls, today's sleet,
 The crabapple is beautiful and lovely, inviting spring down.
 [Crabapple Spring]
-Wang
+2021.11.27 Wang
 
 ---
 
@@ -866,7 +866,7 @@ Five sorrows under the March flowers
 Straight in the night, the sky wandering on its own
 Empty streets, clouds entering, a heart full of sorrow
 Together in the spring wind, on my own brow
-Shuhua
+2026.05.15 Shuhua
 
 ---
 
