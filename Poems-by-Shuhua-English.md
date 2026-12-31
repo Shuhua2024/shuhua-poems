@@ -1,6 +1,6 @@
 # Poems by Shuhua
 
-Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 90 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
+Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 103 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
 
 ---
 
@@ -681,6 +681,16 @@ Peace and sorrow, pondering a gun
 
 ---
 
+## Words, Fire （言火）
+"Words, Fire"
+The fireworks of the human world
+Always rise and fall
+The withering of the years
+Shows not half a point of starlight
+2021.11.12
+
+---
+
 ## Peach Blossom, Drunk Writing （桃花醉书）
 
 "Peach Blossom, Drunk Writing"
@@ -733,6 +743,21 @@ Where are the halted lines of poetry?
 
 ---
 
+## Sweet and Bitter （甜苦）
+"Sweet and Bitter"
+The bitterness others do not want to eat
+I can only silently endure bitterness that should not be mine
+Eat enough bitterness
+And it turns sweet
+Meet enough things
+And I am already used to it
+The things I do not want
+No one helps you
+No one feels your bitterness
+2021.11.25
+
+---
+
 ## Dark Forest （黑暗森林）
 
 "Dark Forest"
@@ -777,6 +802,16 @@ Cold and lonely people often suffer, walking short
 The bright moon shines on the branch tips
 Forgetting myself, a man walks, the sky is desolate and cold
 2023.11.04 Shuhua
+
+---
+
+## The Worthy of Nine Boats, Part Four （九舟贤 其四）
+"The Worthy of Nine Boats, Part Four"
+Who keeps thinking, thinking of home
+Five shores, hard boats send snow and sand
+The worthy do not seek profit to the end
+In ten years, not one summer to be had
+2021.11.19
 
 ---
 
@@ -887,6 +922,16 @@ Peace counts as a lifetime unforgettable
 
 ---
 
+## Into the Sky （入空）
+"Into the Sky"
+Whenever I think of the sky, from autumn to winter
+Falling snow on my sleeves, bitter weariness drips with shame
+Meeting again, wild wind in the mountain stream
+If heaven has disdain, name lost, seeking profit
+2021.11.26
+
+---
+
 ## The Body Is Warm (Untitled) （身体是热的）
 
 The body is warm,
@@ -901,6 +946,16 @@ You are lovely,
 Now you are cold.
 2021.12.15
 4:54
+
+---
+
+## Straying into Heavenly Leisure （误入天闲）
+"Straying into Heavenly Leisure"
+Long and heavy, yin and yang have nothing to do with heaven
+Ten years, the valley turns, nine nights hard to sleep
+Mountain leisure, mist as if a flying immortal
+The cliff wall, empty, next, entering before the fall
+2021.11.18
 
 ---
 
@@ -1004,6 +1059,16 @@ The crabapple is beautiful and lovely, inviting spring down.
 
 ---
 
+## The Worthy of Nine Boats, Part Two （九舟贤 其二）
+"The Worthy of Nine Boats, Part Two"
+A dragon like nine boats watching water immortals
+Laughing at myself, leveling with my worthy friends
+Seeking again, reaching the pass, all tea and worthiness
+Friends in harmony, long and far, meeting again
+2021.11.15
+
+---
+
 ## She Thinks （她想）
 
 Watching from afar and respecting her,
@@ -1037,6 +1102,16 @@ A gentleman strokes the qin, feasting in a wine pavilion
 
 ---
 
+## The Worthy of Nine Boats, Part Three （九舟贤 其三）
+"The Worthy of Nine Boats, Part Three"
+Boat chapters, a feast journey to the farthest south
+Feet soaked in lake water, scenery of ten thousand mountains
+Jade appears, parting, entering through the Three Gorges
+Nine boats, sunny sky, sea and level river
+2021.11.16
+
+---
+
 ## A Thousand Years （千载）
 
 A thousand evenings, all well, the Yellow River and mountains
@@ -1045,6 +1120,17 @@ Sweaty eyes lost, the lantern slide burns
 Weeping water, today hard to forget, hard to return
 A thousand years
 2021.11.04
+
+---
+
+## Mediocrity （庸）
+"Mediocrity"
+You rely on
+Mortal eyes, a common body
+A whole life sitting in a chair
+Not chaotic, not lost
+Light, yet weight
+2021.11.27
 
 ---
 
@@ -1071,6 +1157,16 @@ Nine tails, unbewildered; fur and bone, yellow and mighty.
 
 ---
 
+## Evil Invades （恶侵）
+"Evil Invades"
+Ugly evil human world, darkness crosses a thousand
+Turning back to change oneself, hard water mistakes the well
+Always it could be unnecessary, why indulge it
+Only a kind heart can wake human nature again
+2021.11.27
+
+---
+
 ## Divine Deer （神鹿）
 "Divine Deer"
 Lake water, divine deer, towering over the mountain peak
@@ -1092,6 +1188,16 @@ Leaving the room, looking at sea and sky
 Living level, still leisurely
 Ten thousand thoughts, years in the bedroom
 2021.11.15
+
+---
+
+## For Words （为言）
+"For Words"
+Poetry is half a life
+Talking long, bitter pines
+Going smoothly, preparing for wild wind
+Passing through time, the same heart
+2021.11.29
 
 ---
 
@@ -1124,6 +1230,16 @@ The evening scene in my spare time, which I drown in, because I was not yet rest
 
 ---
 
+## Forgetting the World （忘世间）
+"Forgetting the World"
+Level bitterness, one human world
+Half a body shows a face
+Warm home, with water, moving
+Passing coolness, you enter the throat
+2021.12.03
+
+---
+
 ## Sorrow （悲）
 
 "Sorrow"
@@ -1142,6 +1258,16 @@ The world is not lost, a hundred million years sitting and singing
 If not a peaceful house, why not make a chapter
 If not to gain one line, afterward, feeling sorrow
 2021.10.15
+
+---
+
+## The Worthy of Nine Boats, Part Five （九舟贤 其五）
+"The Worthy of Nine Boats, Part Five"
+Sending off five boats, it is zither strings
+Riding a boat, appearing again in cloud, mist, smoke
+Beautiful eaves, in the journey, counting before the fall
+Pavilion far, nine immortals, ten heavens beyond
+2021.11.25
 
 ---
 
@@ -1254,6 +1380,19 @@ Singing alone, cloud sorrow, wind fluff is cold
 Autumn leaves fall to dust and rise with the wind
 Letting the cold pierce through iron clothes
 2023.11.24
+
+---
+
+## The Middle Lake （中湖）
+"The Middle Lake"
+A lake, beautiful, its immortal
+Blue sky facing heaviness
+Wonderful, strange, fantastical
+Seeing deep, the square bottom
+White above, remaining
+The middle lake, not knowing what beauty
+Its beauty is said: this lake, beauty beyond taking in, seen from afar, once floating
+2021.10.25
 
 ---
 

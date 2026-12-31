@@ -18,7 +18,7 @@
 
 ---
 
-This collection holds **90 pieces**, kept as they were written. The notebook holds **140 poems** in total; more will be added over time.
+This collection holds **103 pieces**, kept as they were written. The notebook holds **140 poems** in total; more will be added over time.
 
 Written from 2020 to 2026: scenery, love, roads, night shifts, and how an ordinary person lives.
 
@@ -60,62 +60,75 @@ Written from 2020 to 2026: scenery, love, roads, night shifts, and how an ordina
 32. Breaking a Willow Branch
 33. Depression
 34. Wound
-35. Peach Blossom, Drunk Writing
-36. Sound for Sorrow
-37. Injustice
-38. Sick, Yet Embracing the Moon (Untitled)
-39. Sorrow and Desire, Writing
-40. Dark Forest
-41. Ten Thousand Breaths
-42. Frost on the Empty Cold
-43. The Twenty-First of the Eleventh Month (Untitled)
-44. Ten Thousand Mountain Years
-45. Record of Seeking Alone
-46. Tethered
-47. The Worthy of the Nine Provinces
-48. Pain
-49. They Envy the Rich People's Splendor and Wealth (Untitled)
-50. The Assassin Novelist
-51. Life
-52. Death
-53. The Body Is Warm (Untitled)
-54. Words of a Beauty
-55. Outside the Window
-56. Meeting Eyes
-57. Hibiscus Tour
-58. Peach Blossom, Drunk Writing, Part Two
-59. Heartbreak
-60. Hard to Regret
-61. Rain and Dew, Misty
-62. Crabapple Spring
-63. She Thinks
-64. Beauty of the Capital
-65. A Thousand Years
-66. With This, Ah
-67. Spirit Beasts of Mountains and Waters
-68. Divine Deer
-69. Going to the Sea and Sky, Part Two
-70. The Dream's Beauty Opens
-71. Bewitched by Profit
-72. Evening Scene in Spare Time (Untitled)
-73. Sorrow
-74. After Sorrow
-75. Empty Clouds, Light Feet (Untitled)
-76. Pink Evening Glow (Untitled)
-77. Meeting and Looking Up
-78. I Think at Night (Untitled)
-79. Leaning on a Sleepless Head (Untitled)
-80. Drinking Water (Untitled)
-81. Leaning Hair Toward You (Untitled)
-82. Autumn Leaves Fall to Dust (Untitled)
-83. Burn
-84. Untitled
-85. Five Sorrows Under the March Flowers (Untitled)
-86. Words Lying in a Late Studio
-87. Who Knows the Sunset (Untitled)
-88. Thinking of the Milky Way at Night (Untitled)
-89. Chang'an, an Old Home (Untitled)
-90. Autumn Title
+35. Words, Fire
+36. Peach Blossom, Drunk Writing
+37. Sound for Sorrow
+38. Injustice
+39. Sick, Yet Embracing the Moon (Untitled)
+40. Sorrow and Desire, Writing
+41. Sweet and Bitter
+42. Dark Forest
+43. Ten Thousand Breaths
+44. Frost on the Empty Cold
+45. The Twenty-First of the Eleventh Month (Untitled)
+46. The Worthy of Nine Boats, Part Four
+47. Ten Thousand Mountain Years
+48. Record of Seeking Alone
+49. Tethered
+50. The Worthy of the Nine Provinces
+51. Pain
+52. They Envy the Rich People's Splendor and Wealth (Untitled)
+53. The Assassin Novelist
+54. Life
+55. Death
+56. Into the Sky
+57. The Body Is Warm (Untitled)
+58. Straying into Heavenly Leisure
+59. Words of a Beauty
+60. Outside the Window
+61. Meeting Eyes
+62. Hibiscus Tour
+63. Peach Blossom, Drunk Writing, Part Two
+64. Heartbreak
+65. Hard to Regret
+66. Rain and Dew, Misty
+67. Crabapple Spring
+68. The Worthy of Nine Boats, Part Two
+69. She Thinks
+70. Beauty of the Capital
+71. The Worthy of Nine Boats, Part Three
+72. A Thousand Years
+73. Mediocrity
+74. With This, Ah
+75. Spirit Beasts of Mountains and Waters
+76. Evil Invades
+77. Divine Deer
+78. Going to the Sea and Sky, Part Two
+79. For Words
+80. The Dream's Beauty Opens
+81. Bewitched by Profit
+82. Evening Scene in Spare Time (Untitled)
+83. Forgetting the World
+84. Sorrow
+85. After Sorrow
+86. The Worthy of Nine Boats, Part Five
+87. Empty Clouds, Light Feet (Untitled)
+88. Pink Evening Glow (Untitled)
+89. Meeting and Looking Up
+90. I Think at Night (Untitled)
+91. Leaning on a Sleepless Head (Untitled)
+92. Drinking Water (Untitled)
+93. Leaning Hair Toward You (Untitled)
+94. Autumn Leaves Fall to Dust (Untitled)
+95. The Middle Lake
+96. Burn
+97. Untitled
+98. Five Sorrows Under the March Flowers (Untitled)
+99. Words Lying in a Late Studio
+100. Who Knows the Sunset (Untitled)
+101. Thinking of the Milky Way at Night (Untitled)
+102. Chang'an, an Old Home (Untitled)
+103. Autumn Title
 
 ---
 
