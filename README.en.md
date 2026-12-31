@@ -58,13 +58,13 @@ Written from 2020 to 2026: scenery, love, roads, night shifts, and how an ordina
 30. Breaking a Willow Branch
 31. Peach Blossom, Drunk Writing
 32. Sick, Yet Embracing the Moon (Untitled)
-33. Sorrowful Heart, Drinking and Writing
+33. Sorrow and Desire, Writing
 34. The Twenty-First of the Eleventh Month (Untitled)
 35. Ten Thousand Mountain Years
 36. Tethered
 37. The Worthy of the Nine Provinces
 38. They Envy the Rich People's Splendor and Wealth (Untitled)
-39. The Novelist Who Stabs Qin
+39. The Assassin Novelist
 40. The Body Is Warm (Untitled)
 41. Words of a Beauty
 42. Rain and Dew, Misty
@@ -73,7 +73,7 @@ Written from 2020 to 2026: scenery, love, roads, night shifts, and how an ordina
 45. A Thousand Evenings, All Well (Untitled, screenshot did not show the full text)
 46. Spirit Beasts of Mountains and Waters
 47. Evening Scene in Spare Time (Untitled)
-48. Sorrowful Heart
+48. Sorrow
 49. Empty Clouds, Light Feet (Untitled)
 50. Pink Evening Glow (Untitled)
 51. I Think at Night (Untitled)

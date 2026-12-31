@@ -535,7 +535,7 @@ Flowers in a mirror, the moon on water, at first plain and dim, the traces of th
 ## Night （夜）
 
 "Night"
-The starry night is beautiful, drunk without a trace,
+The starry night is beautiful, drunk without evening glow,
 A waning moon shines bright; wind, black sand.
 One person walks to the night lighthouse,
 Turning back — do I still miss her.
@@ -556,9 +556,9 @@ This scene should be frozen for a moment, the night full of stars shining into t
 
 "Setting Sun"
 The setting sun's pink glow retreats, long and slow.
-Far off, the red sun is full of fragrance.
-Looking up [?] at the blue sky, sighing without cease,
-The paper and brush fall — why does nothing change.
+At the edge, the red sun is full of fragrance.
+Looking up at the blue sky, sighing without cease,
+The paper and brush fall — why is there no peace.
 2024.05.12 Wang Hongle
 
 ---
@@ -655,12 +655,12 @@ Waking in a daze, leaving wind, eyes green and murky
 
 ---
 
-## Sorrowful Heart, Drinking and Writing （悲心饮书）
+## Sorrow and Desire, Writing （悲欲书）
 
-"Sorrowful Heart, Drinking and Writing"
-Sorrow is already heaven showing a kindred soul,
+"Sorrow and Desire, Writing"
+Sorrow is already a ruler showing a kindred soul,
 Wanting wine to appear — where is there to drink.
-Can [?] put down the brush in hand,
+One can see the brush in hand put down,
 Where are the halted lines of poetry?
 2020.12.23 Wang Hongle
 
@@ -685,9 +685,9 @@ Forgetting myself, a man walks, the sky is desolate and cold
 
 "Ten Thousand Mountain Years"
 Leisurely alone here among the mountain rocks,
-Light rain tilts its box over ten thousand mountain years.
+Light rain pours down over ten thousand mountain years.
 Wandering the old forest, matters never idle,
-Only waiting for the mountain woods to bare a little rock.
+Only waiting for the mountain woods to surely bare the rock.
 2024.03.31 Wang Hongle
 
 ---
@@ -729,13 +729,13 @@ Heavy makeup to cover up their own hypocrisy
 
 ---
 
-## The Novelist Who Stabs Qin （刺秦小说家）
+## The Assassin Novelist （刺杀小说家）
 
-"The Novelist Who Stabs Qin"
+"The Assassin Novelist"
 Red ghosts are hard to foresee, soldiers hard to guard against,
 Rebellion — ten thousand people, for the peak, go mad.
 Life and death fear not, beside the human heart,
-Sitting and waiting, corpses strewn across ten thousand mountain ridges.
+Sitting and waiting, corpses strewn, ten thousand mountains resound.
 2024.09.06 Wang Hongle
 
 ---
@@ -760,9 +760,9 @@ Now you are cold.
 ## Words of a Beauty （美人话）
 
 "Words of a Beauty"
-Speechless, begging this beauty like a painting,
+Speechless, expressing a beauty like a painting,
 Turning away, secretly glad, smiling into a flower.
-[?] silver stars gaze; she has fled,
+A thousand silver stars gaze; she was chosen,
 Not knowing where the girl's home may be.
 2021.09.08 Wang Hongle
 
@@ -826,12 +826,12 @@ A thousand years
 ## Spirit Beasts of Mountains and Waters （山水灵兽）
 
 "Spirit Beasts of Mountains and Waters"
-How to know the harmonious beasts; gods and spirits fill the sky.
+How to know the harmonious beasts; gods and spirits face the daylight, filling it.
 Red-headed, huge-bodied — that is the Kun, a beast.
-Ghost [?] nine oxen, emperors and immortal dragons.
-The Baize seeks guests; Tianwu walks the human way.
-Nine phoenixes at heaven's cabinet; the heavenly dog, Shang [?].
-Nine tails, a heart unbewildered; fur and bone, yellow and mighty.
+Ghost axe, nine oxen, emperors and immortal dragons.
+The Baize, a dry guest; Tianhao, eight heads.
+Nine phoenixes at heaven's cabinet; the heavenly dog, its sound slipping away.
+Nine tails, unbewildered; fur and bone, yellow and mighty.
 2024.05.12
 
 ---
@@ -844,10 +844,10 @@ The evening scene in my spare time, which I drown in, because I was not yet rest
 
 ---
 
-## Sorrowful Heart （悲心）
+## Sorrow （悲）
 
-"Sorrowful Heart"
-For me, a sorrowful heart is wounded,
+"Sorrow"
+For me, sorrow wounds,
 A thousand years of fantasy.
 Grace in parting sorrow,
 It could become a vast ocean.
