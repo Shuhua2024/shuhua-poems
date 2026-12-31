@@ -1,6 +1,6 @@
 # Poems by Shuhua
 
-Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 62 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
+Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 67 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
 
 ---
 
@@ -634,6 +634,17 @@ Spring comes, breaking a willow branch, sighing over parting and falling.
 
 ---
 
+## Depression （抑郁）
+
+"Depression"
+All sides can be seen, remembered at all times
+I have no lasting joy, and no contending song
+Suddenly regretting without intent, feeling the weight
+Once I laughed at the wind, now already without sorrow
+2021.09.10
+
+---
+
 ## Peach Blossom, Drunk Writing （桃花醉书）
 
 "Peach Blossom, Drunk Writing"
@@ -663,6 +674,17 @@ Wanting wine to appear — where is there to drink.
 One can see the brush in hand put down,
 Where are the halted lines of poetry?
 2020.12.23
+
+---
+
+## Dark Forest （黑暗森林）
+
+"Dark Forest"
+Fallen thoughts, unable to look back
+A thousand years of confinement, how little remains
+Vast and boundless, sand enters golden earth
+Once I was lost, yet never desolate
+2021.09.06
 
 ---
 
@@ -740,6 +762,20 @@ Sitting and waiting, corpses strewn, ten thousand mountains resound.
 
 ---
 
+## Life （生）
+
+"Life"
+A smiling face, not a swan, light and faint
+A purple zither cast away its brilliance
+In the wind, rain passes, peace
+The word love, how many times unbearable
+Flying snow, sin, unease
+Why only a few stops
+This is my empire, the emperor's
+2021.09.16
+
+---
+
 ## The Body Is Warm (Untitled) （身体是热的）
 
 The body is warm,
@@ -765,6 +801,19 @@ Turning away, secretly glad, smiling into a flower.
 A thousand silver stars gaze; she was chosen,
 Not knowing where the girl's home may be.
 2021.09.08
+
+---
+
+## Hibiscus Tour （芙蓉游）
+
+"Hibiscus Tour"
+Watching generations change hearts, a hibiscus tour
+Long parted, meeting again, a mountain's head
+Joy opens the face, sitting in a cool pavilion
+Sleep-talk endless, turning into wind
+A career falls, unsuccessful
+Bitterness ends, gathering feeling, drinking wine mad
+2021.09.14
 
 ---
 
@@ -833,6 +882,17 @@ The Baize, a dry guest; Tianhao, eight heads.
 Nine phoenixes at heaven's cabinet; the heavenly dog, its sound slipping away.
 Nine tails, unbewildered; fur and bone, yellow and mighty.
 2021.05.12
+
+---
+
+## The Dream's Beauty Opens （梦美开）
+
+"The Dream's Beauty Opens"
+The dream, slightly drunk, does not open itself
+Tens of thousands come walking in
+Lake cherry, immortal beauty, flying splendid
+The second half — fen — contention, summer arrives
+2021.09.13
 
 ---
 

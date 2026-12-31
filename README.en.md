@@ -18,7 +18,7 @@
 
 ---
 
-This collection holds **62 pieces**, kept as they were written. The notebook holds **140 poems** in total; more will be added over time.
+This collection holds **67 pieces**, kept as they were written. The notebook holds **140 poems** in total; more will be added over time.
 
 Written from 2020 to 2026: scenery, love, roads, night shifts, and how an ordinary person lives.
 
@@ -56,38 +56,43 @@ Written from 2020 to 2026: scenery, love, roads, night shifts, and how an ordina
 28. Autumn Leaves (Untitled)
 29. Youth (Prose, Untitled)
 30. Breaking a Willow Branch
-31. Peach Blossom, Drunk Writing
-32. Sick, Yet Embracing the Moon (Untitled)
-33. Sorrow and Desire, Writing
-34. The Twenty-First of the Eleventh Month (Untitled)
-35. Ten Thousand Mountain Years
-36. Tethered
-37. The Worthy of the Nine Provinces
-38. They Envy the Rich People's Splendor and Wealth (Untitled)
-39. The Assassin Novelist
-40. The Body Is Warm (Untitled)
-41. Words of a Beauty
-42. Rain and Dew, Misty
-43. Crabapple Spring
-44. She Thinks
-45. A Thousand Evenings, All Well (Untitled, screenshot did not show the full text)
-46. Spirit Beasts of Mountains and Waters
-47. Evening Scene in Spare Time (Untitled)
-48. Sorrow
-49. Empty Clouds, Light Feet (Untitled)
-50. Pink Evening Glow (Untitled)
-51. I Think at Night (Untitled)
-52. Leaning on a Sleepless Head (Untitled)
-53. Drinking Water (Untitled)
-54. Leaning Hair Toward You (Untitled)
-55. Autumn Leaves Fall to Dust (Untitled)
-56. Burn
-57. Five Sorrows Under the March Flowers (Untitled)
-58. Words Lying in a Late Studio
-59. Who Knows the Sunset (Untitled)
-60. Thinking of the Milky Way at Night (Untitled)
-61. Chang'an, an Old Home (Untitled)
-62. Autumn Title
+31. Depression
+32. Peach Blossom, Drunk Writing
+33. Sick, Yet Embracing the Moon (Untitled)
+34. Sorrow and Desire, Writing
+35. Dark Forest
+36. The Twenty-First of the Eleventh Month (Untitled)
+37. Ten Thousand Mountain Years
+38. Tethered
+39. The Worthy of the Nine Provinces
+40. They Envy the Rich People's Splendor and Wealth (Untitled)
+41. The Assassin Novelist
+42. Life
+43. The Body Is Warm (Untitled)
+44. Words of a Beauty
+45. Hibiscus Tour
+46. Rain and Dew, Misty
+47. Crabapple Spring
+48. She Thinks
+49. A Thousand Evenings, All Well (Untitled, screenshot did not show the full text)
+50. Spirit Beasts of Mountains and Waters
+51. The Dream's Beauty Opens
+52. Evening Scene in Spare Time (Untitled)
+53. Sorrow
+54. Empty Clouds, Light Feet (Untitled)
+55. Pink Evening Glow (Untitled)
+56. I Think at Night (Untitled)
+57. Leaning on a Sleepless Head (Untitled)
+58. Drinking Water (Untitled)
+59. Leaning Hair Toward You (Untitled)
+60. Autumn Leaves Fall to Dust (Untitled)
+61. Burn
+62. Five Sorrows Under the March Flowers (Untitled)
+63. Words Lying in a Late Studio
+64. Who Knows the Sunset (Untitled)
+65. Thinking of the Milky Way at Night (Untitled)
+66. Chang'an, an Old Home (Untitled)
+67. Autumn Title
 
 ---
 
