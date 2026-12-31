@@ -539,7 +539,7 @@ The starry night is beautiful, drunk without evening glow,
 A waning moon shines bright; wind, black sand.
 One person walks to the night lighthouse,
 Turning back — do I still miss her.
-2021.09.03 Wang Hongle
+2021.09.03
 
 ---
 
@@ -559,7 +559,7 @@ The setting sun's pink glow retreats, long and slow.
 At the edge, the red sun is full of fragrance.
 Looking up at the blue sky, sighing without cease,
 The paper and brush fall — why is there no peace.
-2021.05.12 Wang Hongle
+2021.05.12
 
 ---
 
@@ -641,7 +641,7 @@ From the first glance, I was glad,
 Coldness toward me, cast aside in return.
 Why can she not take your place,
 I had already fallen in love with you.
-2021.09.04 Wang Hongle
+2021.09.04
 
 ---
 
@@ -662,7 +662,7 @@ Sorrow is already a ruler showing a kindred soul,
 Wanting wine to appear — where is there to drink.
 One can see the brush in hand put down,
 Where are the halted lines of poetry?
-2020.12.23 Wang Hongle
+2020.12.23
 
 ---
 
@@ -688,7 +688,7 @@ Leisurely alone here among the mountain rocks,
 Light rain pours down over ten thousand mountain years.
 Wandering the old forest, matters never idle,
 Only waiting for the mountain woods to surely bare the rock.
-2021.03.31 Wang Hongle
+2021.03.31
 
 ---
 
@@ -715,7 +715,7 @@ The nine provinces lie hidden as the second month rises to the sky,
 Free and at ease, a worthy held in the hand.
 This life, no regret for a beautiful face's smile,
 Oneself dwelling among the rocks of deep mountains.
-2021.01.30 Shuhua Wang Hongle
+2021.01.30
 
 ---
 
@@ -736,7 +736,7 @@ Red ghosts are hard to foresee, soldiers hard to guard against,
 Rebellion — ten thousand people, for the peak, go mad.
 Life and death fear not, beside the human heart,
 Sitting and waiting, corpses strewn, ten thousand mountains resound.
-2021.09.06 Wang Hongle
+2021.09.06
 
 ---
 
@@ -764,7 +764,7 @@ Speechless, expressing a beauty like a painting,
 Turning away, secretly glad, smiling into a flower.
 A thousand silver stars gaze; she was chosen,
 Not knowing where the girl's home may be.
-2021.09.08 Wang Hongle
+2021.09.08
 
 ---
 
@@ -851,7 +851,7 @@ For me, sorrow wounds,
 A thousand years of fantasy.
 Grace in parting sorrow,
 It could become a vast ocean.
-2021.09.09 Wang Hongle
+2021.09.09
 
 ---
 
