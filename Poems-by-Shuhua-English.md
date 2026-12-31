@@ -539,7 +539,7 @@ The starry night is beautiful, drunk without evening glow,
 A waning moon shines bright; wind, black sand.
 One person walks to the night lighthouse,
 Turning back — do I still miss her.
-2024.09.03 Wang Hongle
+2021.09.03 Wang Hongle
 
 ---
 
@@ -559,7 +559,7 @@ The setting sun's pink glow retreats, long and slow.
 At the edge, the red sun is full of fragrance.
 Looking up at the blue sky, sighing without cease,
 The paper and brush fall — why is there no peace.
-2024.05.12 Wang Hongle
+2021.05.12 Wang Hongle
 
 ---
 
@@ -641,7 +641,7 @@ From the first glance, I was glad,
 Coldness toward me, cast aside in return.
 Why can she not take your place,
 I had already fallen in love with you.
-2024.09.04 Wang Hongle
+2021.09.04 Wang Hongle
 
 ---
 
@@ -688,7 +688,7 @@ Leisurely alone here among the mountain rocks,
 Light rain pours down over ten thousand mountain years.
 Wandering the old forest, matters never idle,
 Only waiting for the mountain woods to surely bare the rock.
-2024.03.31 Wang Hongle
+2021.03.31 Wang Hongle
 
 ---
 
@@ -736,7 +736,7 @@ Red ghosts are hard to foresee, soldiers hard to guard against,
 Rebellion — ten thousand people, for the peak, go mad.
 Life and death fear not, beside the human heart,
 Sitting and waiting, corpses strewn, ten thousand mountains resound.
-2024.09.06 Wang Hongle
+2021.09.06 Wang Hongle
 
 ---
 
@@ -832,7 +832,7 @@ Ghost axe, nine oxen, emperors and immortal dragons.
 The Baize, a dry guest; Tianhao, eight heads.
 Nine phoenixes at heaven's cabinet; the heavenly dog, its sound slipping away.
 Nine tails, unbewildered; fur and bone, yellow and mighty.
-2024.05.12
+2021.05.12
 
 ---
 
