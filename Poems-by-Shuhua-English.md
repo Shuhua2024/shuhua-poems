@@ -1,6 +1,6 @@
 # Poems by Shuhua
 
-Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 52 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
+Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 62 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
 
 ---
 
@@ -532,12 +532,34 @@ Flowers in a mirror, the moon on water, at first plain and dim, the traces of th
 
 ---
 
+## Night （夜）
+
+"Night"
+The starry night is beautiful, drunk without a trace,
+A waning moon shines bright; wind, black sand.
+One person walks to the night lighthouse,
+Turning back — do I still miss her.
+2024.09.03 Wang Hongle
+
+---
+
 ## The Moonlight Is Beautiful （月色真美）
 
 The moonlight is beautiful
 In a humble house, gazing far at the clear jade plate, a clear window, foggy lamps, shadows lose their color
 This scene should be frozen for a moment, the night full of stars shining into the long river
 2025.09.26 Written in Shaanxi
+
+---
+
+## Setting Sun （落日）
+
+"Setting Sun"
+The setting sun's pink glow retreats, long and slow.
+Far off, the red sun is full of fragrance.
+Looking up [?] at the blue sky, sighing without cease,
+The paper and brush fall — why does nothing change.
+2024.05.12 Wang Hongle
 
 ---
 
@@ -612,6 +634,17 @@ Spring comes, breaking a willow branch, sighing over parting and falling.
 
 ---
 
+## Peach Blossom, Drunk Writing （桃花醉书）
+
+"Peach Blossom, Drunk Writing"
+From the first glance, I was glad,
+Coldness toward me, cast aside in return.
+Why can she not take your place,
+I had already fallen in love with you.
+2024.09.04 Wang Hongle
+
+---
+
 ## Sick, Yet Embracing the Moon (Untitled) （病却揽月）
 
 Sick, yet embracing the moon, looking from high up
@@ -619,6 +652,17 @@ Everyone hopes for a talented young man
 Lost and blurred, in the end still cold on four walls
 Waking in a daze, leaving wind, eyes green and murky
 2023.12.02 Shuhua.
+
+---
+
+## Sorrowful Heart, Drinking and Writing （悲心饮书）
+
+"Sorrowful Heart, Drinking and Writing"
+Sorrow is already heaven showing a kindred soul,
+Wanting wine to appear — where is there to drink.
+Can [?] put down the brush in hand,
+Where are the halted lines of poetry?
+2020.12.23 Wang Hongle
 
 ---
 
@@ -634,6 +678,17 @@ Cold and lonely people often suffer, walking short
 The bright moon shines on the branch tips
 Forgetting myself, a man walks, the sky is desolate and cold
 2023.11.04 Shuhua
+
+---
+
+## Ten Thousand Mountain Years （万山年）
+
+"Ten Thousand Mountain Years"
+Leisurely alone here among the mountain rocks,
+Light rain tilts its box over ten thousand mountain years.
+Wandering the old forest, matters never idle,
+Only waiting for the mountain woods to bare a little rock.
+2024.03.31 Wang Hongle
 
 ---
 
@@ -653,6 +708,17 @@ Lying down, not startled.
 
 ---
 
+## The Worthy of the Nine Provinces （九州贤）
+
+"The Worthy of the Nine Provinces"
+The nine provinces lie hidden as the second month rises to the sky,
+Free and at ease, a worthy held in the hand.
+This life, no regret for a beautiful face's smile,
+Oneself dwelling among the rocks of deep mountains.
+2021.01.30 Shuhua Wang Hongle
+
+---
+
 ## They Envy the Rich People's Splendor and Wealth (Untitled) （她们羡慕着富人的荣华富贵）
 
 They envy the rich people's splendor and wealth
@@ -660,6 +726,17 @@ Sighing over their own goal-having decadence
 All looking sideways, discriminating against poor people's embarrassment
 Heavy makeup to cover up their own hypocrisy
 2024.03.15 Shuhua
+
+---
+
+## The Novelist Who Stabs Qin （刺秦小说家）
+
+"The Novelist Who Stabs Qin"
+Red ghosts are hard to foresee, soldiers hard to guard against,
+Rebellion — ten thousand people, for the peak, go mad.
+Life and death fear not, beside the human heart,
+Sitting and waiting, corpses strewn across ten thousand mountain ridges.
+2024.09.06 Wang Hongle
 
 ---
 
@@ -677,6 +754,17 @@ You are lovely,
 Now you are cold.
 2021.12.15
 4:54
+
+---
+
+## Words of a Beauty （美人话）
+
+"Words of a Beauty"
+Speechless, begging this beauty like a painting,
+Turning away, secretly glad, smiling into a flower.
+[?] silver stars gaze; she has fled,
+Not knowing where the girl's home may be.
+2021.09.08 Wang Hongle
 
 ---
 
@@ -735,11 +823,35 @@ A thousand years
 
 ---
 
+## Spirit Beasts of Mountains and Waters （山水灵兽）
+
+"Spirit Beasts of Mountains and Waters"
+How to know the harmonious beasts; gods and spirits fill the sky.
+Red-headed, huge-bodied — that is the Kun, a beast.
+Ghost [?] nine oxen, emperors and immortal dragons.
+The Baize seeks guests; Tianwu walks the human way.
+Nine phoenixes at heaven's cabinet; the heavenly dog, Shang [?].
+Nine tails, a heart unbewildered; fur and bone, yellow and mighty.
+2024.05.12
+
+---
+
 ## Evening Scene in Spare Time (Untitled) （余时暝景）
 
 The evening scene in my spare time, which I drown in, because I was not yet restless, this is the scene that startled me in my childhood, I watch the waves of crows in the sky and the spreading crimson slowly merging, the red glow hangs between sky and earth, making the shining light sink and fall.
 
 2023.05.29 Shuhua
+
+---
+
+## Sorrowful Heart （悲心）
+
+"Sorrowful Heart"
+For me, a sorrowful heart is wounded,
+A thousand years of fantasy.
+Grace in parting sorrow,
+It could become a vast ocean.
+2021.09.09 Wang Hongle
 
 ---
 
