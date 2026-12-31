@@ -905,7 +905,7 @@ One life, one world, only loving you
 "Heartbreak"
 Her bright lips tremble, lodging for the night
 How drunk, looking up at the starry sky
-Thinking of joy, the wrong person, begging for seedlings
+Thinking of joy, the wrong person, begging for an echo
 No words, in the end, mourning and wailing
 2021.10.07
 
