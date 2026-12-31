@@ -1,6 +1,6 @@
 # Poems by Shuhua
 
-Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 138 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
+Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 172 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
 
 ---
 
@@ -28,7 +28,6 @@ Downstairs the horn sounds again
 Like a brief wail
 Filling every corner of the room...
 2023.11.10 Shuhua
-
 
 ---
 
@@ -60,7 +59,6 @@ The windows become bright again
 Silence sweeps over the whole carriage again...
 
 2023.09.30 Shuhua
-
 
 ---
 
@@ -114,7 +112,6 @@ I gave a bitter laugh
 And found I cannot even do something as simple as laughing
 "I" then disappeared
 2026.10.21 Shuhua
-
 
 ---
 
@@ -177,7 +174,6 @@ And so I lost the ability to speak for good
 
 2026.10.19 Shuhua
 
-
 ---
 
 ## Fear （惊恐）
@@ -229,7 +225,6 @@ Or being overturned by reality will hurt too much
 
 2026.12.26 Shuhua
 
-
 ---
 
 ## History Too Long, and Too Short （历史太长又太短）
@@ -238,7 +233,6 @@ China's history is too long, too long for one book to hold it all;
 China's history is too short again — a few words are enough to sum up these 5,000 years of feudal rule.
 
 2026.12.31 Shuhua
-
 
 ---
 
@@ -278,7 +272,6 @@ I don't care about any of this anymore
 
 2026.09.30 Chang'an
 
-
 ---
 
 ## Youth (Untitled)
@@ -289,7 +282,6 @@ Years from now, remembering again
 Only that green and blurry memory remains
 
 2026.06.16
-
 
 ---
 
@@ -326,7 +318,6 @@ Come, wash away this loneliness
 Until dawn
 2023.10.11 Shuhua
 
-
 ---
 
 ## A Little Something Today (Untitled) （今天的一点）
@@ -345,7 +336,6 @@ Stories.
 I hope I can have more inspiration,
 To comfort this lonely soul of mine.
 2023.10.28 Shuhua
-
 
 ---
 
@@ -372,7 +362,6 @@ Human personal feelings seem so fragile here
 The piano sound slowly faded away
 Calmly facing loss and regret
 2026.05.11 Written in Chang'an, Shuhua
-
 
 ---
 
@@ -402,7 +391,6 @@ For letting me feel the real life and youth I never had
 I will forever love everything I have
 2024.10.25
 
-
 ---
 
 ## Four in the Morning, Still Awake (Untitled) （夜更四时）
@@ -413,7 +401,6 @@ Ten thousand catties press on my body, suffering unspoken, tired and powerless, 
 Clutching tightly the few coins of my wages, running toward a life of firewood, rice, oil and salt
 
 2026.07.08 Shuhua
-
 
 ---
 
@@ -443,6 +430,27 @@ When I come back to myself
 What remains is only emptiness
 2023.12.24
 
+---
+
+## Cold Sunlight （冰冷阳光）
+
+"Cold Sunlight"
+Sunlight falls on my body
+And I feel an abnormal cold
+Only then do I realize
+The boiling water in my hands has already lost its warmth
+I am dead
+My heart is dead
+There is no light in my eyes like before
+Extreme pain with nowhere to speak it
+Let me live as another person
+It brings a little comfort
+But the person in the mirror is too strange
+The one who laughed out loud every day
+Now has eyes full of despair and loneliness
+Who caused all of this
+It was that warm sunlight
+2023.03.21 Shuhua
 
 ---
 
@@ -480,7 +488,6 @@ But that bird
 Will care very much...
 2023.10.23 Shuhua
 
-
 ---
 
 ## Buried in Snow （雪藏）
@@ -489,7 +496,6 @@ The curtain is dyed with cold snow, desolate and cool, raising a hand to hold it
 Raising my head, the wind carries me into the rain, the ginkgo as if buried and hidden in snow
 
 2026.12.09 Shu
-
 
 ---
 
@@ -512,7 +518,6 @@ But what can be done
 I can only helplessly face all of this
 2024.01.28 Shuhua
 
-
 ---
 
 ## Rain Pattering Outside the Eaves (Untitled) （檐外雨潺潺）
@@ -520,6 +525,46 @@ I can only helplessly face all of this
 Rain pattering outside the eaves, autumn night all over Chang'an
 2026.08.12
 
+---
+
+## Words of the World （世言）
+
+"Words of the World"
+Now no one asks, and tears come out
+What is there to ask, a few words lost, life's road broken
+Alone I open my face for others, rising and falling
+Stabbed through half a life's sigh
+Words write a lifetime of regret
+Words exhausted, no one cares
+The setting sun alone is brilliant
+2022.06.23
+
+---
+
+## Words on the View （景言）
+
+"Words on the View"
+The first time in my life I saw purple clouds dye the whole sky
+In the east, pink clouds kept company with the setting sun's glow
+How I wanted to watch the sky full of beauty with her
+But alone I sat on the steps, waiting for the purple to fade, yet not for the pink
+2022.07.01
+
+---
+
+## This Poem for Ms. Xiao （此诗赠肖女士）
+
+"This Poem for Ms. Xiao"
+The twenty-sixth of the second month
+You and I parted
+One step, ten thousand miles
+For you I made this poem
+To show my remembrance
+On the eve of Mid-Autumn, at half the night, we met
+Bright eyes, words close yet late
+We should have been friends for a long, long time
+Only I will keep my heart to myself in the end
+2023.02.16
 
 ---
 
@@ -529,7 +574,6 @@ Osmanthus shaking its leaves, rhyming on the branch tips, stroking old traces, a
 Suddenly turning back, autumn is already late, this hesitation, sorrow tracing back to my eyes
 2025.10.08 Written in Shaanxi
 
-
 ---
 
 ## Cherry Tree Slope (Untitled) （樱树坡道）
@@ -538,6 +582,51 @@ On the cherry tree slope I remember our meeting, tears again and again, how can 
 Even with this parting, still walking on firmly, a thin stream flowing long is also like a dream
 2025.09.25 Written in Shaanxi
 
+---
+
+## Book Raised in the Human World （人间提书）
+
+"Book Raised in the Human World"
+Having stayed in the human world long enough
+I saw every face of human nature
+And saw the ugliness within
+Naturally, I grew numb
+Having stayed in the human world long enough
+Even blooming flowers will wither
+In the end, it is the human world's deceit
+Having stayed in the human world long enough
+The full moon became a waning moon
+The rose's season had also come to its end
+2022.05.19
+
+---
+
+## The One I Miss Far Away （远方思念的人）
+
+"The One I Miss Far Away"
+The fragrance in the tea
+Is my longing for you
+The bitterness in the tea
+Is my liking for you
+One thin strand of tea
+Yet holds endless longing
+Held in my mouth
+As if held forever in my heart
+2022.10.12
+
+---
+
+## When the Rose Was Picked (Untitled) （玫瑰被摘走的时候）
+
+When the rose was picked
+She never thought about what came after
+And was content with how things were
+When she withered
+She was abandoned, betrayed
+When she dried up
+She became a wisp of smoke
+And went wandering the world with the summer wind
+2023.03.19 Shuhua
 
 ---
 
@@ -553,7 +642,6 @@ Flowers in a mirror, the moon on water, at first plain and dim, the traces of th
 
 2025.09.19, written in Shaanxi
 
-
 ---
 
 ## Night （夜）
@@ -565,6 +653,39 @@ One person walks to the night lighthouse,
 Turning back — do I still miss her.
 2021.09.03
 
+---
+
+## Nothing （无）
+
+"Nothing"
+If heaven wants me dead
+No need to wail in mourning
+Hide me halfway up the mountains
+No stele raised, only sorrow spread
+2022.06.21
+
+---
+
+## Moon Book of Love （月书情）
+
+"Moon Book of Love"
+I drink in joy, leaning on the pavilion tower
+My eyes watch the moon wander above the palace
+Far off, a pipa plays its level notes
+Ten thousand thoughts, to see her and rest
+At dawn the birds cry, sunlight joins the day
+The moon fades, sky and clouds sleep together
+Holding her soft hand, I bid farewell
+Her shadow follows the white clouds, lingering here
+Facing the pink clouds, my heart full of joy
+That evening, facing the moon, I weep with a broken face
+Why ask the moon to stir ripples
+Only atop the palace, rising in dance
+Poetry written beneath the bright moon
+Lights out, I walk alone
+Cold wind into my bones, silence without answer
+My body cold, I lodge beneath a sky of stars
+2022.11.22
 
 ---
 
@@ -574,7 +695,6 @@ The moonlight is beautiful
 In a humble house, gazing far at the clear jade plate, a clear window, foggy lamps, shadows lose their color
 This scene should be frozen for a moment, the night full of stars shining into the long river
 2025.09.26 Written in Shaanxi
-
 
 ---
 
@@ -587,10 +707,10 @@ Looking up at the blue sky, sighing without cease,
 The paper and brush fall — why is there no peace.
 2021.05.12
 
-
 ---
 
 ## Evening Wind, Writing Before the Empty Sky （晚风空前书）
+
 "Evening Wind, Writing Before the Empty Sky"
 Evening wind, night sky, summer drifting long
 Cool and light, it blows upon my heart
@@ -598,10 +718,89 @@ Moonlight, clear and drunk, looks behind me
 Remaining scattered stars, fault, bright water, graceful
 2021.10.18
 
+---
+
+## She Thinks IV （她想 其四）
+
+"She Thinks IV"
+Not for anyone
+Only for one person
+I do not know if you have feelings for me
+Sitting in three warmths, freezing alone
+Two years have passed, long have I thought of you
+Watching a whole life, willingly like this
+Loved through falling rain, the sky long
+Clutching my heart, snow passes, love wounded
+You are like a February flower
+I water and wash you
+Too many words, nothing expressed
+Just this love, white-haired for a lifetime
+2022.05.18
+
+---
+
+## Book Raised for Roses （玫瑰提书）
+
+"Book Raised for Roses"
+Falling roses
+The beauty of the red setting sun
+They hope the clouds will return
+Feel my roses
+The human world is the most beautiful
+At night the moon is quiet, sleep in peace
+Within this, clear water settles
+I love my roses
+2022.05.24
+
+---
+
+## Life Is Long and Dull (Untitled) （人生漫长且枯燥）
+
+"Life Is Long and Dull"
+Life is long and dull
+Meet someone you truly like
+And in that single instant
+Life gains its value
+2022.09.20
+
+---
+
+## With This, Ah II （以此为兮 其二）
+
+"With This, Ah II"
+On the twelfth night I chant this book
+For the sake of what I remember
+With this, ah
+Rising on the wind, I stand in the jade pavilion
+Begonia flowers, gathering a half-life's sigh
+Laughing, drunk I lie and write of the road ahead
+Months of grey, the cold of parting
+2022.12.10
+
+---
+
+## Losing Taught Me to Cherish (Untitled) （失去让我懂得了珍惜）
+
+Losing taught me to cherish
+Cherishing became, in others' mouths, possessiveness
+And made me lose again
+2023.03.19 Shuhua
+
+---
+
+## A Half-Life Sigh （半生叹）
+
+"A Half-Life Sigh"
+Look at her face, a half-life sigh
+Once I gathered half a life, a few bends in the road
+The past goes and never returns
+When can the world's beauty of before be seen again?
+2022.06.23
 
 ---
 
 ## Going to the Sea and Sky （去海天）
+
 "Going to the Sea and Sky"
 Every day, night, hard to sleep
 Wanting to go to the edge of sky and sea
@@ -613,7 +812,6 @@ The setting sun, feeling rests, ten thousand
 Wanting love, lost and scattered
 2021.11.01
 
-
 ---
 
 ## The Night Before Mid-Autumn (Untitled) （中秋前夜）
@@ -624,7 +822,6 @@ Parting, turning over and over, when will we meet again
 Crossing again, meeting autumn, falling on cold branches
 2026.05.22 Shuhua
 
-
 ---
 
 ## Meeting Spring, Looking Back at a Sky Full of Red Evening Glow (Untitled) （逢春望却满红夕）
@@ -634,7 +831,6 @@ By the river, remembering from afar, hiding my hometown
 Willow branches rise slanting with the wind
 Mud kicked up, its fishy smell enters my throat and nose
 2026.05.21
-
 
 ---
 
@@ -657,13 +853,47 @@ One life, one lifetime
 
 ---
 
+## The More People Want to Forget (Untitled) （人们越是想要忘记的东西）
+
+"The More People Want to Forget"
+The things people most want to forget
+Are the ones remembered most clearly
+The things people most want to obtain
+Are the ones forever out of reach
+2022.06.26
+
+---
+
+## Desire （欲望）
+
+"Desire"
+What the ancients desired
+Desiring, they sought the Buddha between heaven and earth
+Worshipping the spirit of heaven
+Yet people deceive themselves
+In life one gets what one desires
+Yet is fettered by desire, losing one's true heart
+2023.01.09
+
+---
+
+## Plum Blossom （梅）
+
+"Plum Blossom"
+Plum blossoms cover the silver mountains
+Dotting the plain white peaks
+The traveler forgets to return on the road
+The song ends, the people all scatter
+2023.03.07 Shuhua
+
+---
+
 ## Two, Only Two
 
 Two, Only Two
 Quiet as if remembering a short meeting, words and tears drift by the window, the house is cold
 Smoke curls and drifts, filling the room with remnants, putting down the pen to end, the meaning not yet exhausted
 2026.05.04 Written in Chang'an
-
 
 ---
 
@@ -683,6 +913,17 @@ Ten years between
 A lifetime's road, hard to untie
 Spring wind, willows in sun, passing a thousand words
 2022.04.25
+
+---
+
+## Longing （思）
+
+"Longing"
+In the wind there is cloud-longing
+In the clouds there is love-longing
+In the sky there is sunset-longing
+In the night there is moon-longing
+2022.06.01
 
 ---
 
@@ -707,7 +948,6 @@ The past leaves only a broken leaf in my arms.
 
 2026.07.29 Shuhua
 
-
 ---
 
 ## Youth (Prose, Untitled) （青春）
@@ -715,7 +955,6 @@ The past leaves only a broken leaf in my arms.
 My youth is full of bitterness and sourness, yet looking back it was vast and surging. The times are developing, people are also aging, and gradually growing up I found this world is not like what I fantasized about in school. This fucked-up life fills the whole street, coldness and selfish desire fill people's hearts. We really want to change it but find we are powerless, the dust of violence and world-weariness is breathed into everyone's lungs, we want to live well, without worries.
 
 As a child I looked forward to winter, I like snow and also hate snow. Heavy snow buries all good and evil, and what covers it is only humanity's simplest expectation. Winter is as brief as a night-blooming cereus, like my stinking, moldy youth. I cannot remember how many winters I have lived through, compared to the heat of midsummer it instead makes me calmer. Summer has no fireworks, winter has no one I want to see, dreaming my own pathetic, pitiful grand dream, I hope I am buried in winter, so cold it feels like not being alive, parading dreamily in the sky, and in the end falling into the dust with the equally pathetic snow,
-
 
 ---
 
@@ -750,6 +989,16 @@ Spring comes, breaking a willow branch, sighing over parting and falling.
 
 2023.07.10 Shuhua
 
+---
+
+## The Rose Speaks （玫瑰花说）
+
+"The Rose Speaks"
+Petals fall
+Not that it withers away for this
+In the end, unforgettable, still pondering
+Just like the rose, red and bright as fire
+2022.06.25
 
 ---
 
@@ -777,7 +1026,6 @@ Suddenly regretting without intent, feeling the weight
 Once I laughed at the wind, now already without sorrow
 2021.09.10
 
-
 ---
 
 ## Wound （伤）
@@ -788,7 +1036,6 @@ Clearly doing this, where was the wrong
 Knowing shame clearly, beside the one I love
 Peace and sorrow, pondering a gun
 2021.09.18
-
 
 ---
 
@@ -807,7 +1054,85 @@ Gazing, and stopping there
 
 ---
 
+## A Thousand Years II （千载 其二）
+
+"A Thousand Years II"
+Ten thousand rivers, ten thousand plains, once competing for what
+This scene, sand cherished, I shrink back and choose
+Few stars know the guest of this life
+Pass after pass, sighing past, like jade falling
+2022.05.18
+
+---
+
+## Held, Then Falling （维落）
+
+"Held, Then Falling"
+In the end it was wrong
+Laughed off in passing
+Faces and feelings spoken again
+The ending is falling
+2022.05.24
+
+---
+
+## Lost Flowers, Why on the Plum Branch （失花何为梅枝头）
+
+"Lost Flowers, Why on the Plum Branch"
+Fallen flowers like water, never ceasing
+These words, the road wrong, like three golds
+Autumn falls are leaves, why not stop
+Plum blossom, winter snow, paper and ink at work
+2022.05.24
+
+---
+
+## Speaking of Her, a Flower （谈得伊人花）
+
+"Speaking of Her, a Flower"
+Granted a beauty, a few faces of flowers
+Begonias drunk, only with the roses below
+With the moon's fair years, weaving a thousand towers
+Speaking emptily of her, answered by her eyes
+2022.06.11
+
+---
+
+## Hard to Think, Night of Regret （难思夜恨）
+
+"Hard to Think, Night of Regret"
+The longing that does not return to her, regret
+Three springs and autumns, nights, when will they be fragrant
+Leaning only on not enough, my heart trembles
+Watching the moon, hard to think, not yet fallen on the pillow
+2022.06.13
+
+---
+
+## Spring Desire II （春欲 其二）
+
+"Spring Desire II"
+Lamplight about to fade
+Begonia smoke fills the autumn cold
+Together, now boarding the boat
+The fair one is stained for you
+2022.12.09
+
+---
+
+## Words Run Dry （词穷）
+
+"Words Run Dry"
+Wandering mountains, circling waters, to the end of the vast sky
+One should know the dullness, thinking of growing old
+The setting sun, words run dry, seizing the clouds to burn
+Half the stars and moon cross the river bridge
+2023.02.23 Shuhua
+
+---
+
 ## Words, Fire （言火）
+
 "Words, Fire"
 The fireworks of the human world
 Always rise and fall
@@ -815,6 +1140,53 @@ The withering of the years
 Shows not half a point of starlight
 2021.11.12
 
+---
+
+## Ten Thousand （一万）
+
+"Ten Thousand"
+One foot apart, like ten thousand miles
+One morning, eyes meeting, ten thousand joys in the sound
+One song, time returning, embracing ten thousand risings
+One joy, two years, winter, ten thousand partings
+2022.06.29
+
+---
+
+## Classical Words （文言）
+
+"Classical Words"
+Half gathering old light, placed in yellowed books
+Beneath the brush, words in order, never broken long
+Long heard, yellowed books full of love's wounds
+Idle words, a leftover moon, first white and grey
+2022.07.29
+
+---
+
+## Nothing Today, Court Dismissed (Untitled) （今日无事下朝）
+
+"Nothing Today, Court Dismissed"
+Nothing today, court dismissed
+Wine upon the sky, sprinkled over the clouds
+Fighting alone a whole life, breaking the dawn
+The waning moon, after night, the sun's mark
+2022.05.25
+
+---
+
+## Why Abandon （弃何意）
+
+"Why Abandon"
+Within the side, a face watched, nothing empty
+Joy and anger surge, why not yet dyed red
+Words lifted, not yet past, sand should embrace
+This face, until now, words without release
+Always taking self-delight, mocking others
+Only after the end can three mountains be abandoned
+Flowing years, like people, nothing lasting
+Two years end in falling, how many people rest?
+2022.05.28
 
 ---
 
@@ -850,7 +1222,6 @@ Why can she not take your place,
 I had already fallen in love with you.
 2021.09.04
 
-
 ---
 
 ## Why （为何）
@@ -869,13 +1240,13 @@ Then in this life, whom to love
 ---
 
 ## Sound for Sorrow （音为愁）
+
 "Sound for Sorrow"
 Clamor, yet no sound, enters ears and eyes
 Sound travels ten thousand li, returns to the mountaintop
 Quiet as mountains and water, slowly flowing sound
 In this world, sound asks for one sorrow less
 2021.10.14
-
 
 ---
 
@@ -896,13 +1267,13 @@ Is it to grow white-haired together
 ---
 
 ## Injustice （不公）
+
 "Injustice"
 The lord of the world is unjust, a machine of tolerance
 Study well, what is there not to bully
 Faces mourn, unified, turning into evil breath
 In the wind, evil disgust measures people's hearts
 2021.10.21
-
 
 ---
 
@@ -937,6 +1308,16 @@ Lost and blurred, in the end still cold on four walls
 Waking in a daze, leaving wind, eyes green and murky
 2023.12.02 Shuhua.
 
+---
+
+## Two Languages （双语）
+
+"Two Languages"
+Head lowered, gazing at the sky
+As if walking alone in the forest
+Head raised, lowered, following
+Two in the forest laughing in a dream
+2022.07.15
 
 ---
 
@@ -948,7 +1329,6 @@ Wanting wine to appear — where is there to drink.
 One can see the brush in hand put down,
 Where are the halted lines of poetry?
 2020.12.23
-
 
 ---
 
@@ -967,6 +1347,7 @@ I do not know either
 ---
 
 ## Sweet and Bitter （甜苦）
+
 "Sweet and Bitter"
 The bitterness others do not want to eat
 I can only silently endure bitterness that should not be mine
@@ -978,7 +1359,6 @@ The things I do not want
 No one helps you
 No one feels your bitterness
 2021.11.25
-
 
 ---
 
@@ -1002,7 +1382,6 @@ A thousand years of confinement, how little remains
 Vast and boundless, sand enters golden earth
 Once I was lost, yet never desolate
 2021.09.06
-
 
 ---
 
@@ -1030,7 +1409,6 @@ Walking through the century, seeing through you
 Leaving a true heart to rest in ten thousand breaths
 2021.09.28
 
-
 ---
 
 ## Mad Poem, in Reply （狂诗和）
@@ -1045,6 +1423,7 @@ Long laughing, often level and far
 ---
 
 ## Frost on the Empty Cold （空冷上霜）
+
 "Frost on the Empty Cold"
 Frost and snow fall to the ground, cold
 White snow watches feeling's wound
@@ -1052,6 +1431,14 @@ Road after road, all frosted above
 Empty cold, ten thousand miles fragrant
 2021.11.05
 
+---
+
+## Once I Saw Ten Thousand Stars (Untitled) （曾有见万千星光）
+
+"Once I Saw Ten Thousand Stars"
+Once I saw ten thousand stars
+Passed over roads, yet the lamp of a gentle fire
+2022.03.10
 
 ---
 
@@ -1079,7 +1466,6 @@ The bright moon shines on the branch tips
 Forgetting myself, a man walks, the sky is desolate and cold
 2023.11.04 Shuhua
 
-
 ---
 
 ## Remaining Forever （永留）
@@ -1098,6 +1484,7 @@ An empty field left for you
 ---
 
 ## The Worthy of Nine Boats, Part Four （九舟贤 其四）
+
 "The Worthy of Nine Boats, Part Four"
 Who keeps thinking, thinking of home
 Five shores, hard boats send snow and sand
@@ -1105,6 +1492,16 @@ The worthy do not seek profit to the end
 In ten years, not one summer to be had
 2021.11.19
 
+---
+
+## Cloud Sorrow, When Will It Return （云愁几时归）
+
+"Cloud Sorrow, When Will It Return"
+Bright heaven, evening clouds, sorrowful thoughts spreading
+Alas, this hollow body lost, dragon coiling
+Dazed, when will it sparkle and cast its shadow
+Fearing the first dawn's harmony, crossing old longings
+2022.05.27
 
 ---
 
@@ -1132,7 +1529,6 @@ Wandering the old forest, matters never idle,
 Only waiting for the mountain woods to surely bare the rock.
 2021.03.31
 
-
 ---
 
 ## Before the Same Mirror, Thinking （同镜目前思）
@@ -1147,13 +1543,13 @@ Framed into the face, another place to rest
 ---
 
 ## Record of Seeking Alone （独求记）
+
 "Record of Seeking Alone"
 Alone, what feeling, seven waters leaning
 Ten thousand tents, flower years, wind and waves fine
 Seeking one light, I am not in a hurry
 Slowly, quickly growing old, no one remembers
 2021.10.21
-
 
 ---
 
@@ -1182,7 +1578,6 @@ Suddenly,
 Lying down, not startled.
 2023.08.10 Shuhua
 
-
 ---
 
 ## Regretting Before （悔前）
@@ -1205,7 +1600,6 @@ This life, no regret for a beautiful face's smile,
 Oneself dwelling among the rocks of deep mountains.
 2021.01.30
 
-
 ---
 
 ## Pain （痛）
@@ -1216,7 +1610,6 @@ Trembling words, not yet answered
 A heart ice-cold without end
 Right and wrong sting me through
 2021.09.19
-
 
 ---
 
@@ -1239,7 +1632,6 @@ All looking sideways, discriminating against poor people's embarrassment
 Heavy makeup to cover up their own hypocrisy
 2024.03.15 Shuhua
 
-
 ---
 
 ## The Assassin Novelist （刺杀小说家）
@@ -1250,7 +1642,6 @@ Rebellion — ten thousand people, for the peak, go mad.
 Life and death fear not, beside the human heart,
 Sitting and waiting, corpses strewn, ten thousand mountains resound.
 2021.09.06
-
 
 ---
 
@@ -1277,7 +1668,6 @@ Why only a few stops
 This is my empire, the emperor's
 2021.09.16
 
-
 ---
 
 ## Few Thoughts （少想）
@@ -1302,7 +1692,6 @@ Death goes in the left ear and out the right
 Peace counts as a lifetime unforgettable
 2021.09.25
 
-
 ---
 
 ## Words Returning to the Hometown （言回故里）
@@ -1317,13 +1706,13 @@ One word, therefore returning, the battlefield disperses
 ---
 
 ## Into the Sky （入空）
+
 "Into the Sky"
 Whenever I think of the sky, from autumn to winter
 Falling snow on my sleeves, bitter weariness drips with shame
 Meeting again, wild wind in the mountain stream
 If heaven has disdain, name lost, seeking profit
 2021.11.26
-
 
 ---
 
@@ -1353,7 +1742,6 @@ Now you are cold.
 2021.12.15
 4:54
 
-
 ---
 
 ## Seeing （见）
@@ -1372,13 +1760,13 @@ Surely becoming a shirt
 ---
 
 ## Straying into Heavenly Leisure （误入天闲）
+
 "Straying into Heavenly Leisure"
 Long and heavy, yin and yang have nothing to do with heaven
 Ten years, the valley turns, nine nights hard to sleep
 Mountain leisure, mist as if a flying immortal
 The cliff wall, empty, next, entering before the fall
 2021.11.18
-
 
 ---
 
@@ -1402,17 +1790,16 @@ A thousand silver stars gaze; she was chosen,
 Not knowing where the girl's home may be.
 2021.09.08
 
-
 ---
 
 ## Outside the Window （窗外）
+
 "Outside the Window"
 Pedestrians and children play, leisurely feeling
 Birds sing, the world's flourishing sound
 Blue sky has clouds shining overhead
 The window eaves, closed and quiet, beautiful as an image
 2021.11.09
-
 
 ---
 
@@ -1428,13 +1815,13 @@ Evening, under the setting sun, thinking of her charm
 ---
 
 ## Meeting Eyes （对眸）
+
 "Meeting Eyes"
 Looking back with a smile, spring warms and opens
 Stealing a glance, sidelong eyes, not coming on their own
 As if drunk, as if smiling, red lips scatter
 A beauty's eyes are truly lovely
 2021.10.12
-
 
 ---
 
@@ -1464,7 +1851,6 @@ A career falls, unsuccessful
 Bitterness ends, gathering feeling, drinking wine mad
 2021.09.14
 
-
 ---
 
 ## Peach Blossom, Drunk Writing, Part Two （桃花醉书 其二）
@@ -1475,7 +1861,6 @@ Never changed my heart, my words rush
 Never dared confess, afraid of you
 One life, one world, only loving you
 2021.09.26
-
 
 ---
 
@@ -1491,6 +1876,7 @@ One difficulty, do not whiten, rest, danger once
 ---
 
 ## Heartbreak （失恋）
+
 "Heartbreak"
 Her bright lips tremble, lodging for the night
 How drunk, looking up at the starry sky
@@ -1498,10 +1884,10 @@ Thinking of joy, the wrong person, begging for an echo
 No words, in the end, mourning and wailing
 2021.10.07
 
-
 ---
 
 ## Hard to Regret （方悔难）
+
 "Hard to Regret"
 People of the world have no regret, cold
 Carrying, turning, hard to seek
@@ -1512,7 +1898,6 @@ Drunk beneath a tree, ten thousand miles
 This life is plain as water
 Still coming, fate lives, leaning
 2021.11.04
-
 
 ---
 
@@ -1535,7 +1920,6 @@ The mountain peak is half covered, finely misty,
 In the forest, the road is muddy, wet behind my feet.
 "Rain and Dew, Misty"
 
-
 ---
 
 ## Crabapple Spring （棠春）
@@ -1546,7 +1930,6 @@ Closing the door, light rain falls, today's sleet,
 The crabapple is beautiful and lovely, inviting spring down.
 [Crabapple Spring]
 2021.11.10 Wang
-
 
 ---
 
@@ -1562,13 +1945,13 @@ Rocky hill tilting, falling stones, wind scattering, proclaiming
 ---
 
 ## The Worthy of Nine Boats, Part Two （九舟贤 其二）
+
 "The Worthy of Nine Boats, Part Two"
 A dragon like nine boats watching water immortals
 Laughing at myself, leveling with my worthy friends
 Seeking again, reaching the pass, all tea and worthiness
 Friends in harmony, long and far, meeting again
 2021.11.15
-
 
 ---
 
@@ -1593,7 +1976,6 @@ Wandering, thinking in a daze.
 [She Thinks]
 Wang
 
-
 ---
 
 ## Essay "The Other Side of Life", Improvised （作文〈生命的另一面〉临场发挥）
@@ -1608,6 +1990,7 @@ Infinite poetry and distance
 ---
 
 ## Beauty of the Capital （京城丽）
+
 "Beauty of the Capital"
 Human splendor, asking of the capital
 In the forest, an old city, lamplight shy
@@ -1615,17 +1998,16 @@ In the great hall, ten thousand people, actors light
 A gentleman strokes the qin, feasting in a wine pavilion
 2021.11.01
 
-
 ---
 
 ## The Worthy of Nine Boats, Part Three （九舟贤 其三）
+
 "The Worthy of Nine Boats, Part Three"
 Boat chapters, a feast journey to the farthest south
 Feet soaked in lake water, scenery of ten thousand mountains
 Jade appears, parting, entering through the Three Gorges
 Nine boats, sunny sky, sea and level river
 2021.11.16
-
 
 ---
 
@@ -1649,10 +2031,10 @@ Weeping water, today hard to forget, hard to return
 A thousand years
 2021.11.04
 
-
 ---
 
 ## Mediocrity （庸）
+
 "Mediocrity"
 You rely on
 Mortal eyes, a common body
@@ -1661,17 +2043,16 @@ Not chaotic, not lost
 Light, yet weight
 2021.11.27
 
-
 ---
 
 ## With This, Ah （以此为兮）
+
 "With This, Ah"
 With this, ah, sending spring back
 Level intent, beams of light, a hundred winds blow
 Friends do not return, all white and worthy
 The sun rises in the east, parting, walking, long, long, shining
 2021.11.11
-
 
 ---
 
@@ -1696,10 +2077,10 @@ Nine phoenixes at heaven's cabinet; the heavenly dog, its sound slipping away.
 Nine tails, unbewildered; fur and bone, yellow and mighty.
 2021.05.12
 
-
 ---
 
 ## Evil Invades （恶侵）
+
 "Evil Invades"
 Ugly evil human world, darkness crosses a thousand
 Turning back to change oneself, hard water mistakes the well
@@ -1707,17 +2088,16 @@ Always it could be unnecessary, why indulge it
 Only a kind heart can wake human nature again
 2021.11.27
 
-
 ---
 
 ## Divine Deer （神鹿）
+
 "Divine Deer"
 Lake water, divine deer, towering over the mountain peak
 Body light, flying full, looking up at the starry sky
 Antlers long and drifting, immortal beauty in all directions
 Created by the heavenly god itself, in the night, quietly wounded
 2021.10.15
-
 
 ---
 
@@ -1732,6 +2112,7 @@ Human love, for what, how many people
 ---
 
 ## Going to the Sea and Sky, Part Two （去海天 其二）
+
 "Going to the Sea and Sky, Part Two"
 Long appearing, Double Ninth full
 Holding in my heart, fierce, no return
@@ -1743,17 +2124,16 @@ Living level, still leisurely
 Ten thousand thoughts, years in the bedroom
 2021.11.15
 
-
 ---
 
 ## For Words （为言）
+
 "For Words"
 Poetry is half a life
 Talking long, bitter pines
 Going smoothly, preparing for wild wind
 Passing through time, the same heart
 2021.11.29
-
 
 ---
 
@@ -1766,17 +2146,16 @@ Lake cherry, immortal beauty, flying splendid
 The second half — fen — contention, summer arrives
 2021.09.13
 
-
 ---
 
 ## Bewitched by Profit （惑利）
+
 "Bewitched by Profit"
 Wealth cannot be replaced by friends
 Cannot be one embraced by profit
 Money is not all of a lifetime
 Do not let this bewitch yourself
 2020.12.17
-
 
 ---
 
@@ -1786,17 +2165,16 @@ The evening scene in my spare time, which I drown in, because I was not yet rest
 
 2023.05.29 Shuhua
 
-
 ---
 
 ## Forgetting the World （忘世间）
+
 "Forgetting the World"
 Level bitterness, one human world
 Half a body shows a face
 Warm home, with water, moving
 Passing coolness, you enter the throat
 2021.12.03
-
 
 ---
 
@@ -1809,10 +2187,10 @@ Grace in parting sorrow,
 It could become a vast ocean.
 2021.09.09
 
-
 ---
 
 ## After Sorrow （后伤）
+
 "After Sorrow"
 Afterward, feeling sorrow, repaid, begging for an echo
 The world is not lost, a hundred million years sitting and singing
@@ -1820,17 +2198,16 @@ If not a peaceful house, why not make a chapter
 If not to gain one line, afterward, feeling sorrow
 2021.10.15
 
-
 ---
 
 ## The Worthy of Nine Boats, Part Five （九舟贤 其五）
+
 "The Worthy of Nine Boats, Part Five"
 Sending off five boats, it is zither strings
 Riding a boat, appearing again in cloud, mist, smoke
 Beautiful eaves, in the journey, counting before the fall
 Pavilion far, nine immortals, ten heavens beyond
 2021.11.25
-
 
 ---
 
@@ -1841,7 +2218,6 @@ The vast wilderness at dusk, the gentle sun is warm.
 Deep among the scattered stars, a sigh over this life,
 I face the bright sky, half a moon remaining.
 2023.04.25 Shuhua.
-
 
 ---
 
@@ -1866,10 +2242,10 @@ For this beautiful scenery,
 It is nature's salvation for mankind.
 2023.04.27 Shuhua
 
-
 ---
 
 ## Meeting and Looking Up （遇仰）
+
 "Meeting and Looking Up"
 By chance meeting beside the pass
 Red cheeks, double feeling, flourishing
@@ -1879,7 +2255,6 @@ Overloaded, going, a lone lotus
 It is poverty, losing long admiration
 Writing poems to express desire and sorrow
 2021
-
 
 ---
 
@@ -1895,7 +2270,6 @@ I can only think of you and say
 "I ask you, in this life, will we grow old together or not"
 2022.04.19
 
-
 ---
 
 ## Leaning on a Sleepless Head (Untitled) （依未眠头）
@@ -1905,7 +2279,6 @@ These words can be offered, a ringing farewell
 Gazing, can you wither on the branch
 Crystal water, a veil, to send off the parting
 2022.04.25
-
 
 ---
 
@@ -1931,7 +2304,6 @@ If you stay with me for a lifetime
 I will surely accompany you to the very end
 2022.04.02
 
-
 ---
 
 ## Leaning Hair Toward You (Untitled) （依发朝君）
@@ -1942,7 +2314,6 @@ A lonely pen, half a verse, tears wet my clothes
 Singing alone, cloud sorrow, wind fluff is cold
 2023.03.31 Shuhua
 
-
 ---
 
 ## Autumn Leaves Fall to Dust (Untitled) （秋叶落尘）
@@ -1951,10 +2322,10 @@ Autumn leaves fall to dust and rise with the wind
 Letting the cold pierce through iron clothes
 2023.11.24
 
-
 ---
 
 ## The Middle Lake （中湖）
+
 "The Middle Lake"
 A lake, beautiful, its immortal
 Blue sky facing heaviness
@@ -1964,7 +2335,6 @@ White above, remaining
 The middle lake, not knowing what beauty
 Its beauty is said: this lake, beauty beyond taking in, seen from afar, once floating
 2021.10.25
-
 
 ---
 
@@ -1984,17 +2354,16 @@ Pathetic
 Pathetic
 2023.11.01 Shuhua
 
-
 ---
 
 ## Untitled （无题）
+
 "Untitled"
 In the law, extinguished; going south, where
 Northern ghosts, a thousand; once flying immortals
 Among ten thousand mountains, a cloudless sky
 White cranes, ah, curling and leaning
 2021.10.13
-
 
 ---
 
@@ -2005,7 +2374,6 @@ Straight in the night, the sky wandering on its own
 Empty streets, clouds entering, a heart full of sorrow
 Together in the spring wind, on my own brow
 2026.05.15 Shuhua
-
 
 ---
 
@@ -2020,7 +2388,6 @@ Wind stops, dust is fragrant, flowers are already gone
 Sun setting, tired of combing my hair
 2023.09.20 Shuhua
 
-
 ---
 
 ## Who Knows the Sunset (Untitled) （日落谁知）
@@ -2031,7 +2398,6 @@ Sharp radiance is rejected beyond the layers,
 Why should the fortune of living beings be loyalty?
 2022.03.09
 
-
 ---
 
 ## Thinking of the Milky Way at Night (Untitled)
@@ -2040,7 +2406,6 @@ At night I think of the Milky Way, the starry sky forgets its brown.
 My thoughts pour into the white-cloud river, threads joining the clothes of youth.
 2022.01.06
 
-
 ---
 
 ## Chang'an, an Old Home (Untitled)
@@ -2048,7 +2413,6 @@ My thoughts pour into the white-cloud river, threads joining the clothes of yout
 Chang'an, an old home, no path through the human world
 The wind is so enchanting, under the night no one knows
 2021.12.23
-
 
 ---
 
