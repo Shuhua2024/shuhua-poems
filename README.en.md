@@ -18,7 +18,7 @@
 
 ---
 
-This collection holds **72 pieces**, kept as they were written. The notebook holds **140 poems** in total; more will be added over time.
+This collection holds **78 pieces**, kept as they were written. The notebook holds **140 poems** in total; more will be added over time.
 
 Written from 2020 to 2026: scenery, love, roads, night shifts, and how an ordinary person lives.
 
@@ -50,54 +50,60 @@ Written from 2020 to 2026: scenery, love, roads, night shifts, and how an ordina
 22. Night
 23. The Moonlight Is Beautiful
 24. Setting Sun
-25. The Night Before Mid-Autumn (Untitled)
-26. Meeting Spring, Looking Back at a Sky Full of Red Evening Glow (Untitled)
-27. Two, Only Two
-28. Autumn Leaves (Untitled)
-29. Youth (Prose, Untitled)
-30. Breaking a Willow Branch
-31. Depression
-32. Wound
-33. Peach Blossom, Drunk Writing
-34. Sick, Yet Embracing the Moon (Untitled)
-35. Sorrow and Desire, Writing
-36. Dark Forest
-37. Ten Thousand Breaths
-38. The Twenty-First of the Eleventh Month (Untitled)
-39. Ten Thousand Mountain Years
-40. Tethered
-41. The Worthy of the Nine Provinces
-42. Pain
-43. They Envy the Rich People's Splendor and Wealth (Untitled)
-44. The Assassin Novelist
-45. Life
-46. Death
-47. The Body Is Warm (Untitled)
-48. Words of a Beauty
-49. Hibiscus Tour
-50. Peach Blossom, Drunk Writing, Part Two
-51. Rain and Dew, Misty
-52. Crabapple Spring
-53. She Thinks
-54. A Thousand Evenings, All Well (Untitled, screenshot did not show the full text)
-55. Spirit Beasts of Mountains and Waters
-56. The Dream's Beauty Opens
-57. Evening Scene in Spare Time (Untitled)
-58. Sorrow
-59. Empty Clouds, Light Feet (Untitled)
-60. Pink Evening Glow (Untitled)
-61. I Think at Night (Untitled)
-62. Leaning on a Sleepless Head (Untitled)
-63. Drinking Water (Untitled)
-64. Leaning Hair Toward You (Untitled)
-65. Autumn Leaves Fall to Dust (Untitled)
-66. Burn
-67. Five Sorrows Under the March Flowers (Untitled)
-68. Words Lying in a Late Studio
-69. Who Knows the Sunset (Untitled)
-70. Thinking of the Milky Way at Night (Untitled)
-71. Chang'an, an Old Home (Untitled)
-72. Autumn Title
+25. Evening Wind, Writing Before the Empty Sky
+26. The Night Before Mid-Autumn (Untitled)
+27. Meeting Spring, Looking Back at a Sky Full of Red Evening Glow (Untitled)
+28. Two, Only Two
+29. Autumn Leaves (Untitled)
+30. Youth (Prose, Untitled)
+31. Breaking a Willow Branch
+32. Depression
+33. Wound
+34. Peach Blossom, Drunk Writing
+35. Sound for Sorrow
+36. Sick, Yet Embracing the Moon (Untitled)
+37. Sorrow and Desire, Writing
+38. Dark Forest
+39. Ten Thousand Breaths
+40. The Twenty-First of the Eleventh Month (Untitled)
+41. Ten Thousand Mountain Years
+42. Tethered
+43. The Worthy of the Nine Provinces
+44. Pain
+45. They Envy the Rich People's Splendor and Wealth (Untitled)
+46. The Assassin Novelist
+47. Life
+48. Death
+49. The Body Is Warm (Untitled)
+50. Words of a Beauty
+51. Meeting Eyes
+52. Hibiscus Tour
+53. Peach Blossom, Drunk Writing, Part Two
+54. Heartbreak
+55. Rain and Dew, Misty
+56. Crabapple Spring
+57. She Thinks
+58. A Thousand Evenings, All Well (Untitled, screenshot did not show the full text)
+59. Spirit Beasts of Mountains and Waters
+60. Divine Deer
+61. The Dream's Beauty Opens
+62. Evening Scene in Spare Time (Untitled)
+63. Sorrow
+64. Empty Clouds, Light Feet (Untitled)
+65. Pink Evening Glow (Untitled)
+66. I Think at Night (Untitled)
+67. Leaning on a Sleepless Head (Untitled)
+68. Drinking Water (Untitled)
+69. Leaning Hair Toward You (Untitled)
+70. Autumn Leaves Fall to Dust (Untitled)
+71. Burn
+72. Untitled
+73. Five Sorrows Under the March Flowers (Untitled)
+74. Words Lying in a Late Studio
+75. Who Knows the Sunset (Untitled)
+76. Thinking of the Milky Way at Night (Untitled)
+77. Chang'an, an Old Home (Untitled)
+78. Autumn Title
 
 ---
 

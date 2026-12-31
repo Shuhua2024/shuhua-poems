@@ -1,6 +1,6 @@
 # Poems by Shuhua
 
-Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 72 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
+Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 78 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
 
 ---
 
@@ -563,6 +563,15 @@ The paper and brush fall — why is there no peace.
 
 ---
 
+## Evening Wind, Writing Before the Empty Sky （晚风空前书）
+"Evening Wind, Writing Before the Empty Sky"
+Evening wind, night sky, summer drifting long
+Cool and light, it blows upon my heart
+Moonlight, clear and drunk, looks behind me
+Remaining scattered stars, fault, bright water, graceful
+2021.10.18
+
+---
 ## The Night Before Mid-Autumn (Untitled) （中秋前夜）
 
 The night before Mid-Autumn, half the night, I come to know
@@ -667,6 +676,15 @@ I had already fallen in love with you.
 
 ---
 
+## Sound for Sorrow （音为愁）
+"Sound for Sorrow"
+Clamor, yet no sound, enters ears and eyes
+Sound travels ten thousand li, returns to the mountaintop
+Quiet as mountains and water, slowly flowing sound
+In this world, sound asks for one sorrow less
+2021.10.14
+
+---
 ## Sick, Yet Embracing the Moon (Untitled) （病却揽月）
 
 Sick, yet embracing the moon, looking from high up
@@ -850,6 +868,15 @@ Not knowing where the girl's home may be.
 
 ---
 
+## Meeting Eyes （对眸）
+"Meeting Eyes"
+Looking back with a smile, spring warms and opens
+Stealing a glance, sidelong eyes, not coming on their own
+As if drunk, as if smiling, red lips scatter
+A beauty's eyes are truly lovely
+2021.10.12
+
+---
 ## Hibiscus Tour （芙蓉游）
 
 "Hibiscus Tour"
@@ -874,6 +901,15 @@ One life, one world, only loving you
 
 ---
 
+## Heartbreak （失恋）
+"Heartbreak"
+Her bright lips tremble, lodging for the night
+How drunk, looking up at the starry sky
+Thinking of joy, the wrong person, begging for seedlings
+No words, in the end, mourning and wailing
+2021.10.07
+
+---
 ## Rain and Dew, Misty （雨露蒙）
 
 Rainy and overcast, outside the mountains, cold in the wind,
@@ -942,6 +978,15 @@ Nine tails, unbewildered; fur and bone, yellow and mighty.
 
 ---
 
+## Divine Deer （神鹿）
+"Divine Deer"
+Lake water, divine deer, towering over the mountain peak
+Body light, flying full, looking up at the starry sky
+Antlers long and drifting, immortal beauty in all directions
+Created by the heavenly god itself, in the night, quietly wounded
+2021.10.15
+
+---
 ## The Dream's Beauty Opens （梦美开）
 
 "The Dream's Beauty Opens"
@@ -1089,6 +1134,15 @@ Pathetic
 
 ---
 
+## Untitled （无题）
+"Untitled"
+In the law, extinguished; going south, where
+Northern ghosts, a thousand; once flying immortals
+Among ten thousand mountains, a cloudless sky
+White cranes, ah, curling and leaning
+2021.10.13
+
+---
 ## Five Sorrows Under the March Flowers (Untitled) （三月花之下五愁）
 
 Five sorrows under the March flowers
