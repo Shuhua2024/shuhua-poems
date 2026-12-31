@@ -1,6 +1,6 @@
 # Poems by Shuhua
 
-Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 78 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
+Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 90 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
 
 ---
 
@@ -231,6 +231,7 @@ China's history is too long, too long for one book to hold it all;
 China's history is too short again — a few words are enough to sum up these 5,000 years of feudal rule.
 
 2026.12.31 Shuhua
+
 ---
 
 ## Putting On My Headphones (Untitled) （戴上耳机）
@@ -572,6 +573,21 @@ Remaining scattered stars, fault, bright water, graceful
 2021.10.18
 
 ---
+
+## Going to the Sea and Sky （去海天）
+"Going to the Sea and Sky"
+Every day, night, hard to sleep
+Wanting to go to the edge of sky and sea
+Drizzling rain falls on my clothes
+Stopping my feet, looking at the south, ah
+The sea is level, wild geese cry and fly
+Waves walk along the sandy shore
+The setting sun, feeling rests, ten thousand
+Wanting love, lost and scattered
+2021.11.01
+
+---
+
 ## The Night Before Mid-Autumn (Untitled) （中秋前夜）
 
 The night before Mid-Autumn, half the night, I come to know
@@ -685,6 +701,17 @@ In this world, sound asks for one sorrow less
 2021.10.14
 
 ---
+
+## Injustice （不公）
+"Injustice"
+The lord of the world is unjust, a machine of tolerance
+Study well, what is there not to bully
+Faces mourn, unified, turning into evil breath
+In the wind, evil disgust measures people's hearts
+2021.10.21
+
+---
+
 ## Sick, Yet Embracing the Moon (Untitled) （病却揽月）
 
 Sick, yet embracing the moon, looking from high up
@@ -728,6 +755,16 @@ Leaving a true heart to rest in ten thousand breaths
 
 ---
 
+## Frost on the Empty Cold （空冷上霜）
+"Frost on the Empty Cold"
+Frost and snow fall to the ground, cold
+White snow watches feeling's wound
+Road after road, all frosted above
+Empty cold, ten thousand miles fragrant
+2021.11.05
+
+---
+
 ## The Twenty-First of the Eleventh Month (Untitled) （拾壹月廿壹）
 
 The twenty-first of the eleventh month, wind desolate, I improvise this verse
@@ -751,6 +788,16 @@ Light rain pours down over ten thousand mountain years.
 Wandering the old forest, matters never idle,
 Only waiting for the mountain woods to surely bare the rock.
 2021.03.31
+
+---
+
+## Record of Seeking Alone （独求记）
+"Record of Seeking Alone"
+Alone, what feeling, seven waters leaning
+Ten thousand tents, flower years, wind and waves fine
+Seeking one light, I am not in a hurry
+Slowly, quickly growing old, no one remembers
+2021.10.21
 
 ---
 
@@ -868,6 +915,16 @@ Not knowing where the girl's home may be.
 
 ---
 
+## Outside the Window （窗外）
+"Outside the Window"
+Pedestrians and children play, leisurely feeling
+Birds sing, the world's flourishing sound
+Blue sky has clouds shining overhead
+The window eaves, closed and quiet, beautiful as an image
+2021.11.09
+
+---
+
 ## Meeting Eyes （对眸）
 "Meeting Eyes"
 Looking back with a smile, spring warms and opens
@@ -877,6 +934,7 @@ A beauty's eyes are truly lovely
 2021.10.12
 
 ---
+
 ## Hibiscus Tour （芙蓉游）
 
 "Hibiscus Tour"
@@ -910,6 +968,21 @@ No words, in the end, mourning and wailing
 2021.10.07
 
 ---
+
+## Hard to Regret （方悔难）
+"Hard to Regret"
+People of the world have no regret, cold
+Carrying, turning, hard to seek
+Level, level, eyes are a thousand
+Dripping, dripping, grass settles
+If hardship knows a confidant
+Drunk beneath a tree, ten thousand miles
+This life is plain as water
+Still coming, fate lives, leaning
+2021.11.04
+
+---
+
 ## Rain and Dew, Misty （雨露蒙）
 
 Rainy and overcast, outside the mountains, cold in the wind,
@@ -927,7 +1000,7 @@ Closed and quiet, shy of the moon, empty and false.
 Closing the door, light rain falls, today's sleet,
 The crabapple is beautiful and lovely, inviting spring down.
 [Crabapple Spring]
-2021.11.27 Wang
+2021.11.10 Wang
 
 ---
 
@@ -954,14 +1027,34 @@ Wang
 
 ---
 
-## A Thousand Evenings, All Well (Untitled, screenshot did not show the full text) （千夕大好）
+## Beauty of the Capital （京城丽）
+"Beauty of the Capital"
+Human splendor, asking of the capital
+In the forest, an old city, lamplight shy
+In the great hall, ten thousand people, actors light
+A gentleman strokes the qin, feasting in a wine pavilion
+2021.11.01
+
+---
+
+## A Thousand Years （千载）
 
 A thousand evenings, all well, the Yellow River and mountains
 Asking myself, this life is not plain and dull
 Sweaty eyes lost, the lantern slide burns
 Weeping water, today hard to forget, hard to return
 A thousand years
-2021.11.04…
+2021.11.04
+
+---
+
+## With This, Ah （以此为兮）
+"With This, Ah"
+With this, ah, sending spring back
+Level intent, beams of light, a hundred winds blow
+Friends do not return, all white and worthy
+The sun rises in the east, parting, walking, long, long, shining
+2021.11.11
 
 ---
 
@@ -987,6 +1080,21 @@ Created by the heavenly god itself, in the night, quietly wounded
 2021.10.15
 
 ---
+
+## Going to the Sea and Sky, Part Two （去海天 其二）
+"Going to the Sea and Sky, Part Two"
+Long appearing, Double Ninth full
+Holding in my heart, fierce, no return
+Returning home, entering, following a thousand
+Once thinking, long parted, connected
+The moon rises, walking, hard to speak
+Leaving the room, looking at sea and sky
+Living level, still leisurely
+Ten thousand thoughts, years in the bedroom
+2021.11.15
+
+---
+
 ## The Dream's Beauty Opens （梦美开）
 
 "The Dream's Beauty Opens"
@@ -995,6 +1103,16 @@ Tens of thousands come walking in
 Lake cherry, immortal beauty, flying splendid
 The second half — fen — contention, summer arrives
 2021.09.13
+
+---
+
+## Bewitched by Profit （惑利）
+"Bewitched by Profit"
+Wealth cannot be replaced by friends
+Cannot be one embraced by profit
+Money is not all of a lifetime
+Do not let this bewitch yourself
+2020.12.17
 
 ---
 
@@ -1014,6 +1132,16 @@ A thousand years of fantasy.
 Grace in parting sorrow,
 It could become a vast ocean.
 2021.09.09
+
+---
+
+## After Sorrow （后伤）
+"After Sorrow"
+Afterward, feeling sorrow, repaid, begging for an echo
+The world is not lost, a hundred million years sitting and singing
+If not a peaceful house, why not make a chapter
+If not to gain one line, afterward, feeling sorrow
+2021.10.15
 
 ---
 
@@ -1047,6 +1175,19 @@ It makes this world no longer monotonous,
 For this beautiful scenery,
 It is nature's salvation for mankind.
 2023.04.27 Shuhua
+
+---
+
+## Meeting and Looking Up （遇仰）
+"Meeting and Looking Up"
+By chance meeting beside the pass
+Red cheeks, double feeling, flourishing
+Together leaving, the middle road of people
+When with friends, beautiful as a window
+Overloaded, going, a lone lotus
+It is poverty, losing long admiration
+Writing poems to express desire and sorrow
+2021
 
 ---
 
@@ -1143,6 +1284,7 @@ White cranes, ah, curling and leaning
 2021.10.13
 
 ---
+
 ## Five Sorrows Under the March Flowers (Untitled) （三月花之下五愁）
 
 Five sorrows under the March flowers
@@ -1199,5 +1341,3 @@ All I see is sorrow, sighing, then gathered back.
 Sitting in Zhongnan, searching for the years,
 Far and dim, the stars decide the autumn.
 2023.08.25
-
----
