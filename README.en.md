@@ -18,7 +18,7 @@
 
 ---
 
-This collection holds **103 pieces**, kept as they were written. The notebook holds **140 poems** in total; more will be added over time.
+This collection holds **138 pieces**, kept as they were written. The notebook holds **140 poems** in total; more will be added over time.
 
 Written from 2020 to 2026: scenery, love, roads, night shifts, and how an ordinary person lives.
 
@@ -54,81 +54,116 @@ Written from 2020 to 2026: scenery, love, roads, night shifts, and how an ordina
 26. Going to the Sea and Sky
 27. The Night Before Mid-Autumn (Untitled)
 28. Meeting Spring, Looking Back at a Sky Full of Red Evening Glow (Untitled)
-29. Two, Only Two
-30. Autumn Leaves (Untitled)
-31. Youth (Prose, Untitled)
-32. Breaking a Willow Branch
-33. Depression
-34. Wound
-35. Words, Fire
-36. Peach Blossom, Drunk Writing
-37. Sound for Sorrow
-38. Injustice
-39. Sick, Yet Embracing the Moon (Untitled)
-40. Sorrow and Desire, Writing
-41. Sweet and Bitter
-42. Dark Forest
-43. Ten Thousand Breaths
-44. Frost on the Empty Cold
-45. The Twenty-First of the Eleventh Month (Untitled)
-46. The Worthy of Nine Boats, Part Four
-47. Ten Thousand Mountain Years
-48. Record of Seeking Alone
-49. Tethered
-50. The Worthy of the Nine Provinces
-51. Pain
-52. They Envy the Rich People's Splendor and Wealth (Untitled)
-53. The Assassin Novelist
-54. Life
-55. Death
-56. Into the Sky
-57. The Body Is Warm (Untitled)
-58. Straying into Heavenly Leisure
-59. Words of a Beauty
-60. Outside the Window
-61. Meeting Eyes
-62. Hibiscus Tour
-63. Peach Blossom, Drunk Writing, Part Two
-64. Heartbreak
-65. Hard to Regret
-66. Rain and Dew, Misty
-67. Crabapple Spring
-68. The Worthy of Nine Boats, Part Two
-69. She Thinks
-70. Beauty of the Capital
-71. The Worthy of Nine Boats, Part Three
-72. A Thousand Years
-73. Mediocrity
-74. With This, Ah
-75. Spirit Beasts of Mountains and Waters
-76. Evil Invades
-77. Divine Deer
-78. Going to the Sea and Sky, Part Two
-79. For Words
-80. The Dream's Beauty Opens
-81. Bewitched by Profit
-82. Evening Scene in Spare Time (Untitled)
-83. Forgetting the World
-84. Sorrow
-85. After Sorrow
-86. The Worthy of Nine Boats, Part Five
-87. Empty Clouds, Light Feet (Untitled)
-88. Pink Evening Glow (Untitled)
-89. Meeting and Looking Up
-90. I Think at Night (Untitled)
-91. Leaning on a Sleepless Head (Untitled)
-92. Drinking Water (Untitled)
-93. Leaning Hair Toward You (Untitled)
-94. Autumn Leaves Fall to Dust (Untitled)
-95. The Middle Lake
-96. Burn
-97. Untitled
-98. Five Sorrows Under the March Flowers (Untitled)
-99. Words Lying in a Late Studio
-100. Who Knows the Sunset (Untitled)
-101. Thinking of the Milky Way at Night (Untitled)
-102. Chang'an, an Old Home (Untitled)
-103. Autumn Title
+29. Whose Fault Is It
+30. Two, Only Two
+31. She Thinks III
+32. Autumn Leaves (Untitled)
+33. Youth (Prose, Untitled)
+34. Long Parting, Reckless
+35. Breaking a Willow Branch
+36. You
+37. Depression
+38. Wound
+39. No Return
+40. Words, Fire
+41. Thinking of My Hurt, and My Heart
+42. Peach Blossom, Drunk Writing
+43. Why
+44. Sound for Sorrow
+45. Raving Thoughts
+46. Injustice
+47. Spring Desire
+48. Sick, Yet Embracing the Moon (Untitled)
+49. Sorrow and Desire, Writing
+50. The Meaning of What I Live
+51. Sweet and Bitter
+52. That World Can Remain
+53. Dark Forest
+54. Carrying It All Back
+55. Ten Thousand Breaths
+56. Mad Poem, in Reply
+57. Frost on the Empty Cold
+58. What Is Fate
+59. The Twenty-First of the Eleventh Month (Untitled)
+60. Remaining Forever
+61. The Worthy of Nine Boats, Part Four
+62. What Was It That Passed
+63. Ten Thousand Mountain Years
+64. Before the Same Mirror, Thinking
+65. Record of Seeking Alone
+66. Wish to the God of Wealth
+67. Tethered
+68. Regretting Before
+69. The Worthy of the Nine Provinces
+70. Pain
+71. Flowers Under Summer
+72. They Envy the Rich People's Splendor and Wealth (Untitled)
+73. The Assassin Novelist
+74. Straying into Heavenly Leisure, Part Two
+75. Life
+76. Few Thoughts
+77. Death
+78. Words Returning to the Hometown
+79. Into the Sky
+80. Wandering the World, Glory Between
+81. The Body Is Warm (Untitled)
+82. Seeing
+83. Straying into Heavenly Leisure
+84. Straying into Heavenly Leisure, Part Three
+85. Words of a Beauty
+86. Outside the Window
+87. Nai Xi, Remembering the Taste
+88. Meeting Eyes
+89. Red Cliff, Standing on the Shore
+90. Hibiscus Tour
+91. Peach Blossom, Drunk Writing, Part Two
+92. Tears on the Bridge, Hating My Powerlessness (Untitled) （桥潸泪下恨无能（无题））
+93. Heartbreak
+94. Hard to Regret
+95. The Worthy of Nine Boats, Part Six
+96. Rain and Dew, Misty
+97. Crabapple Spring
+98. The Worthy of Nine Boats, Part Seven
+99. The Worthy of Nine Boats, Part Two
+100. She Thinks
+101. Essay "The Other Side of Life", Improvised
+102. Beauty of the Capital
+103. The Worthy of Nine Boats, Part Three
+104. Essay "The Other Side of Life", Improvised, Part Two
+105. A Thousand Years
+106. Mediocrity
+107. With This, Ah
+108. Same Heart, Coexisting
+109. Spirit Beasts of Mountains and Waters
+110. Evil Invades
+111. Divine Deer
+112. Jade Plum, Spring Intent Wandering
+113. Going to the Sea and Sky, Part Two
+114. For Words
+115. The Dream's Beauty Opens
+116. Bewitched by Profit
+117. Evening Scene in Spare Time (Untitled)
+118. Forgetting the World
+119. Sorrow
+120. After Sorrow
+121. The Worthy of Nine Boats, Part Five
+122. Empty Clouds, Light Feet (Untitled)
+123. Pink Evening Glow (Untitled)
+124. Meeting and Looking Up
+125. I Think at Night (Untitled)
+126. Leaning on a Sleepless Head (Untitled)
+127. She Thinks II
+128. Leaning Hair Toward You (Untitled)
+129. Autumn Leaves Fall to Dust (Untitled)
+130. The Middle Lake
+131. Burn
+132. Untitled
+133. Five Sorrows Under the March Flowers (Untitled)
+134. Words Lying in a Late Studio
+135. Who Knows the Sunset (Untitled)
+136. Thinking of the Milky Way at Night (Untitled)
+137. Chang'an, an Old Home (Untitled)
+138. Autumn Title
 
 ---
 
