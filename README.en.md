@@ -18,7 +18,7 @@
 
 ---
 
-This collection holds **67 pieces**, kept as they were written. The notebook holds **140 poems** in total; more will be added over time.
+This collection holds **72 pieces**, kept as they were written. The notebook holds **140 poems** in total; more will be added over time.
 
 Written from 2020 to 2026: scenery, love, roads, night shifts, and how an ordinary person lives.
 
@@ -57,42 +57,47 @@ Written from 2020 to 2026: scenery, love, roads, night shifts, and how an ordina
 29. Youth (Prose, Untitled)
 30. Breaking a Willow Branch
 31. Depression
-32. Peach Blossom, Drunk Writing
-33. Sick, Yet Embracing the Moon (Untitled)
-34. Sorrow and Desire, Writing
-35. Dark Forest
-36. The Twenty-First of the Eleventh Month (Untitled)
-37. Ten Thousand Mountain Years
-38. Tethered
-39. The Worthy of the Nine Provinces
-40. They Envy the Rich People's Splendor and Wealth (Untitled)
-41. The Assassin Novelist
-42. Life
-43. The Body Is Warm (Untitled)
-44. Words of a Beauty
-45. Hibiscus Tour
-46. Rain and Dew, Misty
-47. Crabapple Spring
-48. She Thinks
-49. A Thousand Evenings, All Well (Untitled, screenshot did not show the full text)
-50. Spirit Beasts of Mountains and Waters
-51. The Dream's Beauty Opens
-52. Evening Scene in Spare Time (Untitled)
-53. Sorrow
-54. Empty Clouds, Light Feet (Untitled)
-55. Pink Evening Glow (Untitled)
-56. I Think at Night (Untitled)
-57. Leaning on a Sleepless Head (Untitled)
-58. Drinking Water (Untitled)
-59. Leaning Hair Toward You (Untitled)
-60. Autumn Leaves Fall to Dust (Untitled)
-61. Burn
-62. Five Sorrows Under the March Flowers (Untitled)
-63. Words Lying in a Late Studio
-64. Who Knows the Sunset (Untitled)
-65. Thinking of the Milky Way at Night (Untitled)
-66. Chang'an, an Old Home (Untitled)
-67. Autumn Title
+32. Wound
+33. Peach Blossom, Drunk Writing
+34. Sick, Yet Embracing the Moon (Untitled)
+35. Sorrow and Desire, Writing
+36. Dark Forest
+37. Ten Thousand Breaths
+38. The Twenty-First of the Eleventh Month (Untitled)
+39. Ten Thousand Mountain Years
+40. Tethered
+41. The Worthy of the Nine Provinces
+42. Pain
+43. They Envy the Rich People's Splendor and Wealth (Untitled)
+44. The Assassin Novelist
+45. Life
+46. Death
+47. The Body Is Warm (Untitled)
+48. Words of a Beauty
+49. Hibiscus Tour
+50. Peach Blossom, Drunk Writing, Part Two
+51. Rain and Dew, Misty
+52. Crabapple Spring
+53. She Thinks
+54. A Thousand Evenings, All Well (Untitled, screenshot did not show the full text)
+55. Spirit Beasts of Mountains and Waters
+56. The Dream's Beauty Opens
+57. Evening Scene in Spare Time (Untitled)
+58. Sorrow
+59. Empty Clouds, Light Feet (Untitled)
+60. Pink Evening Glow (Untitled)
+61. I Think at Night (Untitled)
+62. Leaning on a Sleepless Head (Untitled)
+63. Drinking Water (Untitled)
+64. Leaning Hair Toward You (Untitled)
+65. Autumn Leaves Fall to Dust (Untitled)
+66. Burn
+67. Five Sorrows Under the March Flowers (Untitled)
+68. Words Lying in a Late Studio
+69. Who Knows the Sunset (Untitled)
+70. Thinking of the Milky Way at Night (Untitled)
+71. Chang'an, an Old Home (Untitled)
+72. Autumn Title
 
 ---
 

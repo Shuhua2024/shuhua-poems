@@ -1,6 +1,6 @@
 # Poems by Shuhua
 
-Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 67 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
+Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 72 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
 
 ---
 
@@ -645,6 +645,17 @@ Once I laughed at the wind, now already without sorrow
 
 ---
 
+## Wound （伤）
+
+"Wound"
+Crying out unheard, rain and tears in a line
+Clearly doing this, where was the wrong
+Knowing shame clearly, beside the one I love
+Peace and sorrow, pondering a gun
+2021.09.18
+
+---
+
 ## Peach Blossom, Drunk Writing （桃花醉书）
 
 "Peach Blossom, Drunk Writing"
@@ -685,6 +696,17 @@ A thousand years of confinement, how little remains
 Vast and boundless, sand enters golden earth
 Once I was lost, yet never desolate
 2021.09.06
+
+---
+
+## Ten Thousand Breaths （万息）
+
+"Ten Thousand Breaths"
+Gazing and thinking, drifting away, leaning softly
+Beautiful wind, flying snow melting a thousand schemes
+Walking through the century, seeing through you
+Leaving a true heart to rest in ten thousand breaths
+2021.09.28
 
 ---
 
@@ -741,6 +763,17 @@ Oneself dwelling among the rocks of deep mountains.
 
 ---
 
+## Pain （痛）
+
+"Pain"
+Cold wind blows, eastward hair
+Trembling words, not yet answered
+A heart ice-cold without end
+Right and wrong sting me through
+2021.09.19
+
+---
+
 ## They Envy the Rich People's Splendor and Wealth (Untitled) （她们羡慕着富人的荣华富贵）
 
 They envy the rich people's splendor and wealth
@@ -773,6 +806,19 @@ Flying snow, sin, unease
 Why only a few stops
 This is my empire, the emperor's
 2021.09.16
+
+---
+
+## Death （亡）
+
+"Death"
+Great red and purple passed some years
+In life, what cannot be said
+Glad you walked past before my eyes
+Some unfinished things left to be forgotten
+Death goes in the left ear and out the right
+Peace counts as a lifetime unforgettable
+2021.09.25
 
 ---
 
@@ -814,6 +860,17 @@ Sleep-talk endless, turning into wind
 A career falls, unsuccessful
 Bitterness ends, gathering feeling, drinking wine mad
 2021.09.14
+
+---
+
+## Peach Blossom, Drunk Writing, Part Two （桃花醉书 其二）
+
+"Peach Blossom, Drunk Writing, Part Two"
+Truly, truly I like you
+Never changed my heart, my words rush
+Never dared confess, afraid of you
+One life, one world, only loving you
+2021.09.26
 
 ---
 
