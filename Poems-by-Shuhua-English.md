@@ -1,6 +1,6 @@
 # Poems by Shuhua
 
-Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 184 pieces, kept as they were written. These are all the poems he has written.
+Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 185 pieces, kept as they were written. These are all the poems he has written.
 
 ---
 
@@ -959,6 +959,14 @@ By the river, remembering from afar, hiding my hometown
 Willow branches rise slanting with the wind
 Mud kicked up, its fishy smell enters my throat and nose
 2026.05.21
+
+---
+
+## Life Does Not Suffice for Enlightenment (Untitled) （人生不足以为悟）
+
+"Life Does Not Suffice for Enlightenment"
+Life does not suffice for enlightenment, and enlightenment does not suffice for life
+2022.10.17
 
 ---
 
