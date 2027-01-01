@@ -1,6 +1,8 @@
 # Poems by Shuhua
 
-Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 172 pieces, kept as they were written. The notebook holds 140 poems in total; more will be added over time.
+Poems written under the pen name "Shuhua" (书华), translated from Chinese. This collection holds 184 pieces, kept as they were written. These are all the poems he has written.
+
+---
 
 ---
 
@@ -432,6 +434,30 @@ What remains is only emptiness
 
 ---
 
+## On the Ugly Stone （陋石说）
+
+"On the Ugly Stone"
+Though the stone is ugly
+Held and played with for a long time
+Then ugly, then set apart
+Its form shows beauty
+Then a heart of kindness, the ugly one
+Then one understands the ugly stone's sorrow
+Then long watching, far and faint, and speaking
+Then the stone is offered to the world
+The beauty of the ugly stone
+Who finds me beautiful?
+Seeing the ugly, they dislike it
+Far away they avoid it, do not look
+Looking back at the ugliness inside those people
+Unwilling to untie the ugly stone's worry
+Is it not sad
+Sorrow rises, kindness hides
+How many people in the world ask after it?
+2023.04.13 Shuhua
+
+---
+
 ## Cold Sunlight （冰冷阳光）
 
 "Cold Sunlight"
@@ -520,6 +546,23 @@ I can only helplessly face all of this
 
 ---
 
+## Reality （现实）
+
+"Reality"
+I know the false world is beautiful
+But
+Reality is also beautiful
+The beauty of reality shows a real and cruel beauty
+This beauty
+Makes one unable to resist
+This beauty
+One cannot help but praise
+So beautiful it makes people wither for it
+And hate it for it
+2023.04.28 Shuhua
+
+---
+
 ## Rain Pattering Outside the Eaves (Untitled) （檐外雨潺潺）
 
 Rain pattering outside the eaves, autumn night all over Chang'an
@@ -565,6 +608,35 @@ Bright eyes, words close yet late
 We should have been friends for a long, long time
 Only I will keep my heart to myself in the end
 2023.02.16
+
+---
+
+## Thanks （致谢）
+
+"Thanks"
+Thin clothes, walking alone
+Head raised, startled birds
+Scattered
+Angry at the sky
+Beating the ground in bitterness
+Whose chest is full of sorrow, body cold to the bone
+Wind blowing hair white, home has much joy, none?
+Rain falls, night dusk
+Remembering autumn leaves fallen all over the mountains
+Then leaves paved the road around the mountain
+You and I, one heart,treading until our feet broke
+Thunder calls rain, startling and overturning the pot
+Now like startled birds scattering
+Would you rather gladly be a startled bird?
+Would you rather part ways and raise separate banners?
+You and I, both, do not mistake each other
+Each step back toward the sky
+Forgive each other
+The heart itself is kind
+Unwilling to put you in a hard place
+The right road is the reverse
+Thanks for four years of joy!
+2023.03.22 Shuhua
 
 ---
 
@@ -616,6 +688,19 @@ As if held forever in my heart
 
 ---
 
+## Untitled （无题）
+
+"Untitled"
+Flowers will wither
+Why pick them away?
+Stop your hands
+Leave them on the branch
+Next year
+They will bloom all over the branches
+2023.03.29 Shuhua
+
+---
+
 ## When the Rose Was Picked (Untitled) （玫瑰被摘走的时候）
 
 When the rose was picked
@@ -663,6 +748,28 @@ No need to wail in mourning
 Hide me halfway up the mountains
 No stele raised, only sorrow spread
 2022.06.21
+
+---
+
+## Dream Soul Entrusted to the Night （梦魂寄托夜）
+
+"Dream Soul Entrusted to the Night"
+Dream soul entrusted to the night
+Under the night, farewell
+East white, morning daylight
+Not yet plainly planned
+A cup filled with clear wine
+Watching the utmost night with eyes
+Who goes with the guest, soul returning, eyes sending off farewell
+Heavenly mountains, clouds circling, star river filling the wild
+Riverbank farewell
+The guest thanks
+Turning eyes stirs the heartstrings
+Tears, sleepless
+See you in the next life
+May you be born in the next life and we meet
+Dream soul entrusted to your living face
+2023.05 Shuhua
 
 ---
 
@@ -788,6 +895,27 @@ And made me lose again
 
 ---
 
+## Humble Love （卑微的爱）
+
+"Humble Love"
+What am I expecting
+To actually want to pick a rose with bare hands
+But I love her
+More than all the pain
+I am willing to be stabbed by those thorns until covered in wounds
+But I can only watch from far away
+Loving humbly
+She is red and bright like fire
+As if she does not belong to me
+She and I are already people of two worlds
+Who is she?
+She is that thorny rose!
+I want to say truly to that rose:
+I love you!
+2023.03.28 Shuhua
+
+---
+
 ## A Half-Life Sigh （半生叹）
 
 "A Half-Life Sigh"
@@ -831,6 +959,17 @@ By the river, remembering from afar, hiding my hometown
 Willow branches rise slanting with the wind
 Mud kicked up, its fishy smell enters my throat and nose
 2026.05.21
+
+---
+
+## Depression II （抑郁 其二）
+
+"Depression II"
+That sky is beautiful unnaturally
+Those clouds have a little more three-dimensionality
+That forest seems a little cold
+That person smiles a little lonely
+2023.02.29 Shuhua
 
 ---
 
@@ -885,6 +1024,46 @@ Dotting the plain white peaks
 The traveler forgets to return on the road
 The song ends, the people all scatter
 2023.03.07 Shuhua
+
+---
+
+## Raving Thoughts II （呓思 其二）
+
+"Raving Thoughts II"
+I think at night
+Do you know?
+My thoughts go mad for you
+You do not know
+I examine myself three times, four days
+In the end, young, many thoughts at dusk
+For the joy of my life
+Starry eyes, long night endless
+You said:
+Returning, unclear what love is
+Returning, not knowing what joy is
+I understand
+I only hope you will always say:
+Ask you, in this life
+Is it white-headed or not?
+2023.03.24 Shuhua
+
+---
+
+## Seeing Off in Chang'an, Nine Years in My Heart （送长安有怀九载）
+
+"Seeing Off in Chang'an, Nine Years in My Heart"
+For Mr. Mao
+A friend comes from the end of the sky
+Xi'an, nine years in my heart
+East plum flourishes, fiercely gathering
+Only parting, ten thousand waters, what can be done
+Drooping willows, green shade, mountains and rivers remain
+Meaning ends, under autumn, three bows to the tree
+Life has partings
+And must also have reunions
+Fierce fire will finally go out
+Branches will finally turn red
+2022.04.06 Shuhua
 
 ---
 
@@ -1062,6 +1241,43 @@ This scene, sand cherished, I shrink back and choose
 Few stars know the guest of this life
 Pass after pass, sighing past, like jade falling
 2022.05.18
+
+---
+
+## Deep Pavilion, Lonely Sorrow （亭深孤愁）
+
+"Deep Pavilion, Lonely Sorrow"
+Leaning hair toward you, wearing white clothes
+Startled dream, chair feet on the pavilion
+Lonely pen, half a poem, tears wetting clothes
+Singing alone, cloud sorrow, wind floss cold
+2023.03.31 Shuhua
+
+---
+
+## Hidden, Following the Beautiful Face （隐随红颜）
+
+"Hidden, Following the Beautiful Face"
+Floating clouds hide into half the dust and smoke
+Drunk wine, laughing joy, infatuated with the beautiful face
+Clear wind dances along, sleeping under the moon
+I ask why the moon is not full
+2023.04.04 Shuhua
+
+---
+
+## Only Then Regret Is Hard II （方悔难 其二）
+
+"Only Then Regret Is Hard II"
+People of the world have no regret for the cold
+Years turn, hard to seek
+Plain, plain, eyes are a thousand
+Dripping grass, calm
+Seeking, if hard to know a confidant
+The ends of the earth are like neighbors
+A plain life,faint as water
+Still come, life alive, relying
+2023.05.11 Shuhua
 
 ---
 
