@@ -10,7 +10,6 @@ Poems written under the pen name "Shuhua" (书华), translated from Chinese. Thi
 
 ## Untitled （无题）
 
-"Untitled"
 Hung up the phone
 Slowly walked toward the windowsill
 The dark, misty mountain is like an upside-down cloud
@@ -436,7 +435,6 @@ What remains is only emptiness
 
 ## On the Ugly Stone （陋石说）
 
-"On the Ugly Stone"
 Though the stone is ugly
 Held and played with for a long time
 Then ugly, then set apart
@@ -460,7 +458,6 @@ How many people in the world ask after it?
 
 ## Cold Sunlight （冰冷阳光）
 
-"Cold Sunlight"
 Sunlight falls on my body
 And I feel an abnormal cold
 Only then do I realize
@@ -548,7 +545,6 @@ I can only helplessly face all of this
 
 ## Reality （现实）
 
-"Reality"
 I know the false world is beautiful
 But
 Reality is also beautiful
@@ -572,7 +568,6 @@ Rain pattering outside the eaves, autumn night all over Chang'an
 
 ## Words of the World （世言）
 
-"Words of the World"
 Now no one asks, and tears come out
 What is there to ask, a few words lost, life's road broken
 Alone I open my face for others, rising and falling
@@ -586,7 +581,6 @@ The setting sun alone is brilliant
 
 ## Words on the View （景言）
 
-"Words on the View"
 The first time in my life I saw purple clouds dye the whole sky
 In the east, pink clouds kept company with the setting sun's glow
 How I wanted to watch the sky full of beauty with her
@@ -597,7 +591,6 @@ But alone I sat on the steps, waiting for the purple to fade, yet not for the pi
 
 ## This Poem for Ms. Xiao （此诗赠肖女士）
 
-"This Poem for Ms. Xiao"
 The twenty-sixth of the second month
 You and I parted
 One step, ten thousand miles
@@ -613,7 +606,6 @@ Only I will keep my heart to myself in the end
 
 ## Thanks （致谢）
 
-"Thanks"
 Thin clothes, walking alone
 Head raised, startled birds
 Scattered
@@ -658,7 +650,6 @@ Even with this parting, still walking on firmly, a thin stream flowing long is a
 
 ## Book Raised in the Human World （人间提书）
 
-"Book Raised in the Human World"
 Having stayed in the human world long enough
 I saw every face of human nature
 And saw the ugliness within
@@ -675,7 +666,6 @@ The rose's season had also come to its end
 
 ## The One I Miss Far Away （远方思念的人）
 
-"The One I Miss Far Away"
 The fragrance in the tea
 Is my longing for you
 The bitterness in the tea
@@ -690,7 +680,6 @@ As if held forever in my heart
 
 ## Untitled （无题）
 
-"Untitled"
 Flowers will wither
 Why pick them away?
 Stop your hands
@@ -731,7 +720,6 @@ Flowers in a mirror, the moon on water, at first plain and dim, the traces of th
 
 ## Night （夜）
 
-"Night"
 The starry night is beautiful, drunk without evening glow,
 A waning moon shines bright; wind, black sand.
 One person walks to the night lighthouse,
@@ -742,7 +730,6 @@ Turning back — do I still miss her.
 
 ## Nothing （无）
 
-"Nothing"
 If heaven wants me dead
 No need to wail in mourning
 Hide me halfway up the mountains
@@ -753,7 +740,6 @@ No stele raised, only sorrow spread
 
 ## Dream Soul Entrusted to the Night （梦魂寄托夜）
 
-"Dream Soul Entrusted to the Night"
 Dream soul entrusted to the night
 Under the night, farewell
 East white, morning daylight
@@ -775,7 +761,6 @@ Dream soul entrusted to your living face
 
 ## Moon Book of Love （月书情）
 
-"Moon Book of Love"
 I drink in joy, leaning on the pavilion tower
 My eyes watch the moon wander above the palace
 Far off, a pipa plays its level notes
@@ -807,7 +792,6 @@ This scene should be frozen for a moment, the night full of stars shining into t
 
 ## Setting Sun （落日）
 
-"Setting Sun"
 The setting sun's pink glow retreats, long and slow.
 At the edge, the red sun is full of fragrance.
 Looking up at the blue sky, sighing without cease,
@@ -818,7 +802,6 @@ The paper and brush fall — why is there no peace.
 
 ## Evening Wind, Writing Before the Empty Sky （晚风空前书）
 
-"Evening Wind, Writing Before the Empty Sky"
 Evening wind, night sky, summer drifting long
 Cool and light, it blows upon my heart
 Moonlight, clear and drunk, looks behind me
@@ -829,7 +812,6 @@ Remaining scattered stars, fault, bright water, graceful
 
 ## She Thinks IV （她想 其四）
 
-"She Thinks IV"
 Not for anyone
 Only for one person
 I do not know if you have feelings for me
@@ -848,7 +830,6 @@ Just this love, white-haired for a lifetime
 
 ## Book Raised for Roses （玫瑰提书）
 
-"Book Raised for Roses"
 Falling roses
 The beauty of the red setting sun
 They hope the clouds will return
@@ -863,7 +844,6 @@ I love my roses
 
 ## Life Is Long and Dull (Untitled) （人生漫长且枯燥）
 
-"Life Is Long and Dull"
 Life is long and dull
 Meet someone you truly like
 And in that single instant
@@ -874,7 +854,6 @@ Life gains its value
 
 ## With This, Ah II （以此为兮 其二）
 
-"With This, Ah II"
 On the twelfth night I chant this book
 For the sake of what I remember
 With this, ah
@@ -897,7 +876,6 @@ And made me lose again
 
 ## Humble Love （卑微的爱）
 
-"Humble Love"
 What am I expecting
 To actually want to pick a rose with bare hands
 But I love her
@@ -918,7 +896,6 @@ I love you!
 
 ## A Half-Life Sigh （半生叹）
 
-"A Half-Life Sigh"
 Look at her face, a half-life sigh
 Once I gathered half a life, a few bends in the road
 The past goes and never returns
@@ -929,7 +906,6 @@ When can the world's beauty of before be seen again?
 
 ## Going to the Sea and Sky （去海天）
 
-"Going to the Sea and Sky"
 Every day, night, hard to sleep
 Wanting to go to the edge of sky and sea
 Drizzling rain falls on my clothes
@@ -964,7 +940,6 @@ Mud kicked up, its fishy smell enters my throat and nose
 
 ## Life Does Not Suffice for Enlightenment (Untitled) （人生不足以为悟）
 
-"Life Does Not Suffice for Enlightenment"
 Life does not suffice for enlightenment, and enlightenment does not suffice for life
 2022.10.17
 
@@ -972,7 +947,6 @@ Life does not suffice for enlightenment, and enlightenment does not suffice for 
 
 ## Depression II （抑郁 其二）
 
-"Depression II"
 That sky is beautiful unnaturally
 Those clouds have a little more three-dimensionality
 That forest seems a little cold
@@ -983,7 +957,6 @@ That person smiles a little lonely
 
 ## Whose Fault Is It （错谁为）
 
-"Whose Fault Is It"
 I have no power to execute immortals
 Still, people buy their hearts
 A ghost who murders gods
@@ -1002,7 +975,6 @@ One life, one lifetime
 
 ## The More People Want to Forget (Untitled) （人们越是想要忘记的东西）
 
-"The More People Want to Forget"
 The things people most want to forget
 Are the ones remembered most clearly
 The things people most want to obtain
@@ -1013,7 +985,6 @@ Are the ones forever out of reach
 
 ## Desire （欲望）
 
-"Desire"
 What the ancients desired
 Desiring, they sought the Buddha between heaven and earth
 Worshipping the spirit of heaven
@@ -1026,7 +997,6 @@ Yet is fettered by desire, losing one's true heart
 
 ## Plum Blossom （梅）
 
-"Plum Blossom"
 Plum blossoms cover the silver mountains
 Dotting the plain white peaks
 The traveler forgets to return on the road
@@ -1037,7 +1007,6 @@ The song ends, the people all scatter
 
 ## Raving Thoughts II （呓思 其二）
 
-"Raving Thoughts II"
 I think at night
 Do you know?
 My thoughts go mad for you
@@ -1059,7 +1028,6 @@ Is it white-headed or not?
 
 ## Seeing Off in Chang'an, Nine Years in My Heart （送长安有怀九载）
 
-"Seeing Off in Chang'an, Nine Years in My Heart"
 For Mr. Mao
 A friend comes from the end of the sky
 Xi'an, nine years in my heart
@@ -1086,7 +1054,6 @@ Smoke curls and drifts, filling the room with remnants, putting down the pen to 
 
 ## She Thinks III （她想 其三）
 
-"She Thinks III"
 Red clouds, chrysanthemum fragrance
 Barren earth, one expanse of grey-green
 Leaning sleepless, bright eyes, the moon
@@ -1105,7 +1072,6 @@ Spring wind, willows in sun, passing a thousand words
 
 ## Longing （思）
 
-"Longing"
 In the wind there is cloud-longing
 In the clouds there is love-longing
 In the sky there is sunset-longing
@@ -1147,7 +1113,6 @@ As a child I looked forward to winter, I like snow and also hate snow. Heavy sno
 
 ## Long Parting, Reckless （久别肆无惮）
 
-"Long Parting, Reckless"
 All my life, watery intent, faint
 My fate too is bitter-bright
 For a moment, not speaking, fir
@@ -1180,7 +1145,6 @@ Spring comes, breaking a willow branch, sighing over parting and falling.
 
 ## The Rose Speaks （玫瑰花说）
 
-"The Rose Speaks"
 Petals fall
 Not that it withers away for this
 In the end, unforgettable, still pondering
@@ -1191,7 +1155,6 @@ Just like the rose, red and bright as fire
 
 ## You （汝）
 
-"You"
 You are beautiful, yet no one remembers
 Only I clearly know you do not like me
 In your eyes flashes a thread of my raving
@@ -1206,7 +1169,6 @@ One year, wind gone, clouds scattered
 
 ## Depression （抑郁）
 
-"Depression"
 All sides can be seen, remembered at all times
 I have no lasting joy, and no contending song
 Suddenly regretting without intent, feeling the weight
@@ -1217,7 +1179,6 @@ Once I laughed at the wind, now already without sorrow
 
 ## Wound （伤）
 
-"Wound"
 Crying out unheard, rain and tears in a line
 Clearly doing this, where was the wrong
 Knowing shame clearly, beside the one I love
@@ -1228,7 +1189,6 @@ Peace and sorrow, pondering a gun
 
 ## No Return （无回）
 
-"No Return"
 If there were a chance
 I would surely cherish it
 My heart thinks it is ruled by heaven's will
@@ -1243,7 +1203,6 @@ Gazing, and stopping there
 
 ## A Thousand Years II （千载 其二）
 
-"A Thousand Years II"
 Ten thousand rivers, ten thousand plains, once competing for what
 This scene, sand cherished, I shrink back and choose
 Few stars know the guest of this life
@@ -1254,7 +1213,6 @@ Pass after pass, sighing past, like jade falling
 
 ## Deep Pavilion, Lonely Sorrow （亭深孤愁）
 
-"Deep Pavilion, Lonely Sorrow"
 Leaning hair toward you, wearing white clothes
 Startled dream, chair feet on the pavilion
 Lonely pen, half a poem, tears wetting clothes
@@ -1265,7 +1223,6 @@ Singing alone, cloud sorrow, wind floss cold
 
 ## Hidden, Following the Beautiful Face （隐随红颜）
 
-"Hidden, Following the Beautiful Face"
 Floating clouds hide into half the dust and smoke
 Drunk wine, laughing joy, infatuated with the beautiful face
 Clear wind dances along, sleeping under the moon
@@ -1276,7 +1233,6 @@ I ask why the moon is not full
 
 ## Only Then Regret Is Hard II （方悔难 其二）
 
-"Only Then Regret Is Hard II"
 People of the world have no regret for the cold
 Years turn, hard to seek
 Plain, plain, eyes are a thousand
@@ -1291,7 +1247,6 @@ Still come, life alive, relying
 
 ## Held, Then Falling （维落）
 
-"Held, Then Falling"
 In the end it was wrong
 Laughed off in passing
 Faces and feelings spoken again
@@ -1302,7 +1257,6 @@ The ending is falling
 
 ## Lost Flowers, Why on the Plum Branch （失花何为梅枝头）
 
-"Lost Flowers, Why on the Plum Branch"
 Fallen flowers like water, never ceasing
 These words, the road wrong, like three golds
 Autumn falls are leaves, why not stop
@@ -1313,7 +1267,6 @@ Plum blossom, winter snow, paper and ink at work
 
 ## Speaking of Her, a Flower （谈得伊人花）
 
-"Speaking of Her, a Flower"
 Granted a beauty, a few faces of flowers
 Begonias drunk, only with the roses below
 With the moon's fair years, weaving a thousand towers
@@ -1324,7 +1277,6 @@ Speaking emptily of her, answered by her eyes
 
 ## Hard to Think, Night of Regret （难思夜恨）
 
-"Hard to Think, Night of Regret"
 The longing that does not return to her, regret
 Three springs and autumns, nights, when will they be fragrant
 Leaning only on not enough, my heart trembles
@@ -1335,7 +1287,6 @@ Watching the moon, hard to think, not yet fallen on the pillow
 
 ## Spring Desire II （春欲 其二）
 
-"Spring Desire II"
 Lamplight about to fade
 Begonia smoke fills the autumn cold
 Together, now boarding the boat
@@ -1346,7 +1297,6 @@ The fair one is stained for you
 
 ## Words Run Dry （词穷）
 
-"Words Run Dry"
 Wandering mountains, circling waters, to the end of the vast sky
 One should know the dullness, thinking of growing old
 The setting sun, words run dry, seizing the clouds to burn
@@ -1357,7 +1307,6 @@ Half the stars and moon cross the river bridge
 
 ## Words, Fire （言火）
 
-"Words, Fire"
 The fireworks of the human world
 Always rise and fall
 The withering of the years
@@ -1368,7 +1317,6 @@ Shows not half a point of starlight
 
 ## Ten Thousand （一万）
 
-"Ten Thousand"
 One foot apart, like ten thousand miles
 One morning, eyes meeting, ten thousand joys in the sound
 One song, time returning, embracing ten thousand risings
@@ -1379,7 +1327,6 @@ One joy, two years, winter, ten thousand partings
 
 ## Classical Words （文言）
 
-"Classical Words"
 Half gathering old light, placed in yellowed books
 Beneath the brush, words in order, never broken long
 Long heard, yellowed books full of love's wounds
@@ -1390,7 +1337,6 @@ Idle words, a leftover moon, first white and grey
 
 ## Nothing Today, Court Dismissed (Untitled) （今日无事下朝）
 
-"Nothing Today, Court Dismissed"
 Nothing today, court dismissed
 Wine upon the sky, sprinkled over the clouds
 Fighting alone a whole life, breaking the dawn
@@ -1401,7 +1347,6 @@ The waning moon, after night, the sun's mark
 
 ## Why Abandon （弃何意）
 
-"Why Abandon"
 Within the side, a face watched, nothing empty
 Joy and anger surge, why not yet dyed red
 Words lifted, not yet past, sand should embrace
@@ -1416,7 +1361,6 @@ Two years end in falling, how many people rest?
 
 ## Thinking of My Hurt, and My Heart （在想吾伤也心房）
 
-"Thinking of My Hurt, and My Heart"
 Touching, breaking, mistaken
 Dew, fault, losing
 Light by the bed enters the study
@@ -1439,7 +1383,6 @@ Performing, one by one making sounds
 
 ## Peach Blossom, Drunk Writing （桃花醉书）
 
-"Peach Blossom, Drunk Writing"
 From the first glance, I was glad,
 Coldness toward me, cast aside in return.
 Why can she not take your place,
@@ -1450,7 +1393,6 @@ I had already fallen in love with you.
 
 ## Why （为何）
 
-"Why"
 Why smooth sailing all the way
 Eyes not retreating an inch
 What is one bitterness, shedding tears
@@ -1465,7 +1407,6 @@ Then in this life, whom to love
 
 ## Sound for Sorrow （音为愁）
 
-"Sound for Sorrow"
 Clamor, yet no sound, enters ears and eyes
 Sound travels ten thousand li, returns to the mountaintop
 Quiet as mountains and water, slowly flowing sound
@@ -1476,7 +1417,6 @@ In this world, sound asks for one sorrow less
 
 ## Raving Thoughts （呓思）
 
-"Raving Thoughts"
 I am thinking at night
 Do you know
 My thoughts go mad for you
@@ -1492,7 +1432,6 @@ Is it to grow white-haired together
 
 ## Injustice （不公）
 
-"Injustice"
 The lord of the world is unjust, a machine of tolerance
 Study well, what is there not to bully
 Faces mourn, unified, turning into evil breath
@@ -1503,7 +1442,6 @@ In the wind, evil disgust measures people's hearts
 
 ## Spring Desire （春欲）
 
-"Spring Desire"
 Spring tears, flowers about to fall
 Green mud together stains the clothes
 Willows and poplars again blow the sleeves
@@ -1536,7 +1474,6 @@ Waking in a daze, leaving wind, eyes green and murky
 
 ## Two Languages （双语）
 
-"Two Languages"
 Head lowered, gazing at the sky
 As if walking alone in the forest
 Head raised, lowered, following
@@ -1547,7 +1484,6 @@ Two in the forest laughing in a dream
 
 ## Sorrow and Desire, Writing （悲欲书）
 
-"Sorrow and Desire, Writing"
 Sorrow is already a ruler showing a kindred soul,
 Wanting wine to appear — where is there to drink.
 One can see the brush in hand put down,
@@ -1558,7 +1494,6 @@ Where are the halted lines of poetry?
 
 ## The Meaning of What I Live （所活生意）
 
-"The Meaning of What I Live"
 Living for heaven and earth
 Unfortunately returning to the world
 What meaning is there
@@ -1572,7 +1507,6 @@ I do not know either
 
 ## Sweet and Bitter （甜苦）
 
-"Sweet and Bitter"
 The bitterness others do not want to eat
 I can only silently endure bitterness that should not be mine
 Eat enough bitterness
@@ -1588,7 +1522,6 @@ No one feels your bitterness
 
 ## That World Can Remain （其世可存）
 
-"That World Can Remain"
 But then, not yet dead at the end
 One sound, heaven cries
 All things turned to ash
@@ -1600,7 +1533,6 @@ Ten thousand words, never seeing each other again
 
 ## Dark Forest （黑暗森林）
 
-"Dark Forest"
 Fallen thoughts, unable to look back
 A thousand years of confinement, how little remains
 Vast and boundless, sand enters golden earth
@@ -1611,7 +1543,6 @@ Once I was lost, yet never desolate
 
 ## Carrying It All Back （承游扛回休）
 
-"Carrying It All Back"
 In the end I bore everything
 One year, flowers fall from lush branch tips
 Meeting you, do not hold back
@@ -1626,7 +1557,6 @@ Living flowers drift their petals, now seeking
 
 ## Ten Thousand Breaths （万息）
 
-"Ten Thousand Breaths"
 Gazing and thinking, drifting away, leaning softly
 Beautiful wind, flying snow melting a thousand schemes
 Walking through the century, seeing through you
@@ -1637,7 +1567,6 @@ Leaving a true heart to rest in ten thousand breaths
 
 ## Mad Poem, in Reply （狂诗和）
 
-"Mad Poem, in Reply"
 Every poem, stored up, written in reply
 Mad, someone mocks me
 Do not ask; quietly tell
@@ -1648,7 +1577,6 @@ Long laughing, often level and far
 
 ## Frost on the Empty Cold （空冷上霜）
 
-"Frost on the Empty Cold"
 Frost and snow fall to the ground, cold
 White snow watches feeling's wound
 Road after road, all frosted above
@@ -1659,7 +1587,6 @@ Empty cold, ten thousand miles fragrant
 
 ## Once I Saw Ten Thousand Stars (Untitled) （曾有见万千星光）
 
-"Once I Saw Ten Thousand Stars"
 Once I saw ten thousand stars
 Passed over roads, yet the lamp of a gentle fire
 2022.03.10
@@ -1668,7 +1595,6 @@ Passed over roads, yet the lamp of a gentle fire
 
 ## What Is Fate （命何）
 
-"What Is Fate"
 Why infatuation, what is living
 Acting bravely against injustice, nine bends of the Yellow River
 Fate, long mulberry, lamplight over ten thousand borders
@@ -1694,7 +1620,6 @@ Forgetting myself, a man walks, the sky is desolate and cold
 
 ## Remaining Forever （永留）
 
-"Remaining Forever"
 Tears streaming down
 For you, not knowing how to beg
 The year is just one dispersal
@@ -1709,7 +1634,6 @@ An empty field left for you
 
 ## The Worthy of Nine Boats, Part Four （九舟贤 其四）
 
-"The Worthy of Nine Boats, Part Four"
 Who keeps thinking, thinking of home
 Five shores, hard boats send snow and sand
 The worthy do not seek profit to the end
@@ -1720,7 +1644,6 @@ In ten years, not one summer to be had
 
 ## Cloud Sorrow, When Will It Return （云愁几时归）
 
-"Cloud Sorrow, When Will It Return"
 Bright heaven, evening clouds, sorrowful thoughts spreading
 Alas, this hollow body lost, dragon coiling
 Dazed, when will it sparkle and cast its shadow
@@ -1731,7 +1654,6 @@ Fearing the first dawn's harmony, crossing old longings
 
 ## What Was It That Passed （是何而过）
 
-"What Was It That Passed"
 Once, for whom could it pass
 Willows blow as if telling
 Leaves always know feeling and fall
@@ -1746,7 +1668,6 @@ First drunk, face still making
 
 ## Ten Thousand Mountain Years （万山年）
 
-"Ten Thousand Mountain Years"
 Leisurely alone here among the mountain rocks,
 Light rain pours down over ten thousand mountain years.
 Wandering the old forest, matters never idle,
@@ -1757,7 +1678,6 @@ Only waiting for the mountain woods to surely bare the rock.
 
 ## Before the Same Mirror, Thinking （同镜目前思）
 
-"Before the Same Mirror, Thinking"
 Before the same mirror, thinking, raving in dream
 Outer face, playing with hair, eyes blank, waiting
 Spreading light scatters; a girl's eyes, what they lean on
@@ -1768,7 +1688,6 @@ Framed into the face, another place to rest
 
 ## Record of Seeking Alone （独求记）
 
-"Record of Seeking Alone"
 Alone, what feeling, seven waters leaning
 Ten thousand tents, flower years, wind and waves fine
 Seeking one light, I am not in a hurry
@@ -1779,7 +1698,6 @@ Slowly, quickly growing old, no one remembers
 
 ## Wish to the God of Wealth （财神愿）
 
-"Wish to the God of Wealth"
 The God of Wealth could not make the dream come today
 Four seas, five families, going up in white
 Looking at incense, words above, heart silently forgetting
@@ -1806,7 +1724,6 @@ Lying down, not startled.
 
 ## Regretting Before （悔前）
 
-"Regretting Before"
 Tangled a hundred, a thousand times
 One team of four horses, forgetting how far
 Sunlit feeling, walking, a peaceful string
@@ -1817,7 +1734,6 @@ How I wish to return to before
 
 ## The Worthy of the Nine Provinces （九州贤）
 
-"The Worthy of the Nine Provinces"
 The nine provinces lie hidden as the second month rises to the sky,
 Free and at ease, a worthy held in the hand.
 This life, no regret for a beautiful face's smile,
@@ -1828,7 +1744,6 @@ Oneself dwelling among the rocks of deep mountains.
 
 ## Pain （痛）
 
-"Pain"
 Cold wind blows, eastward hair
 Trembling words, not yet answered
 A heart ice-cold without end
@@ -1839,7 +1754,6 @@ Right and wrong sting me through
 
 ## Flowers Under Summer （下夏花）
 
-"Flowers Under Summer"
 You are like a flower, the scene like a painting
 Rain blocks the level rise, not returning to summer
 Feeling, four families, mist water wiping
@@ -1860,7 +1774,6 @@ Heavy makeup to cover up their own hypocrisy
 
 ## The Assassin Novelist （刺杀小说家）
 
-"The Assassin Novelist"
 Red ghosts are hard to foresee, soldiers hard to guard against,
 Rebellion — ten thousand people, for the peak, go mad.
 Life and death fear not, beside the human heart,
@@ -1871,7 +1784,6 @@ Sitting and waiting, corpses strewn, ten thousand mountains resound.
 
 ## Straying into Heavenly Leisure, Part Two （误入天闲 其二）
 
-"Straying into Heavenly Leisure, Part Two"
 Swallow tails fall, idle water, cloudy sky
 Fearful words, a crown closed, long unseen
 After rain, auspicious joining, colored-cloud immortals
@@ -1882,7 +1794,6 @@ Mountain valley, bitter water, soft desert smoke
 
 ## Life （生）
 
-"Life"
 A smiling face, not a swan, light and faint
 A purple zither cast away its brilliance
 In the wind, rain passes, peace
@@ -1896,7 +1807,6 @@ This is my empire, the emperor's
 
 ## Few Thoughts （少想）
 
-"Few Thoughts"
 Young and frivolous, not having met
 Years, home, beautiful scene, speaking of five bests
 A jade instant, night dream, four all prepared
@@ -1907,7 +1817,6 @@ Young waves, looking back, no guilt in heart
 
 ## Death （亡）
 
-"Death"
 Great red and purple passed some years
 In life, what cannot be said
 Glad you walked past before my eyes
@@ -1920,7 +1829,6 @@ Peace counts as a lifetime unforgettable
 
 ## Words Returning to the Hometown （言回故里）
 
-"Words Returning to the Hometown"
 A chest full of hot blood enters the front pass
 Released to return, coming in, to me still
 Fresh wind blows black hair, long parted, at peace
@@ -1931,7 +1839,6 @@ One word, therefore returning, the battlefield disperses
 
 ## Into the Sky （入空）
 
-"Into the Sky"
 Whenever I think of the sky, from autumn to winter
 Falling snow on my sleeves, bitter weariness drips with shame
 Meeting again, wild wind in the mountain stream
@@ -1942,7 +1849,6 @@ If heaven has disdain, name lost, seeking profit
 
 ## Wandering the World, Glory Between （世游间荣）
 
-"Wandering the World, Glory Between"
 Lake surface calm, fresh water wandering
 Bird wings toward the sky, do not look back
 Far away, who knows what there is
@@ -1970,7 +1876,6 @@ Now you are cold.
 
 ## Seeing （见）
 
-"Seeing"
 Level opening, ordinary, ordinary
 Luo leaning on ten thousand mountains
 A vessel does not become immortal
@@ -1985,7 +1890,6 @@ Surely becoming a shirt
 
 ## Straying into Heavenly Leisure （误入天闲）
 
-"Straying into Heavenly Leisure"
 Long and heavy, yin and yang have nothing to do with heaven
 Ten years, the valley turns, nine nights hard to sleep
 Mountain leisure, mist as if a flying immortal
@@ -1996,7 +1900,6 @@ The cliff wall, empty, next, entering before the fall
 
 ## Straying into Heavenly Leisure, Part Three （误入天闲 其三）
 
-"Straying into Heavenly Leisure, Part Three"
 Losing first, letting go, changing intent from before
 Idle words, not language, for falling between
 Mistaken qin, broken writing, an emperor's sky
@@ -2007,7 +1910,6 @@ Grey broken, the string — who does not drown
 
 ## Words of a Beauty （美人话）
 
-"Words of a Beauty"
 Speechless, expressing a beauty like a painting,
 Turning away, secretly glad, smiling into a flower.
 A thousand silver stars gaze; she was chosen,
@@ -2018,7 +1920,6 @@ Not knowing where the girl's home may be.
 
 ## Outside the Window （窗外）
 
-"Outside the Window"
 Pedestrians and children play, leisurely feeling
 Birds sing, the world's flourishing sound
 Blue sky has clouds shining overhead
@@ -2029,7 +1930,6 @@ The window eaves, closed and quiet, beautiful as an image
 
 ## Nai Xi, Remembering the Taste （奈希忆味）
 
-"Nai Xi, Remembering the Taste"
 How, by birth, how to chase shame
 Remembering Xi, not knowing who, already
 Gu full, wine spilled, asking why drunk
@@ -2040,7 +1940,6 @@ Evening, under the setting sun, thinking of her charm
 
 ## Meeting Eyes （对眸）
 
-"Meeting Eyes"
 Looking back with a smile, spring warms and opens
 Stealing a glance, sidelong eyes, not coming on their own
 As if drunk, as if smiling, red lips scatter
@@ -2051,7 +1950,6 @@ A beauty's eyes are truly lovely
 
 ## Red Cliff, Standing on the Shore （赤壁立岸）
 
-"Red Cliff, Standing on the Shore"
 Red clouds, ten thousand hearts
 Cliff blown, wind rests
 Standing, long sky, mad
@@ -2066,7 +1964,6 @@ Next below, dangerous cold
 
 ## Hibiscus Tour （芙蓉游）
 
-"Hibiscus Tour"
 Watching generations change hearts, a hibiscus tour
 Long parted, meeting again, a mountain's head
 Joy opens the face, sitting in a cool pavilion
@@ -2079,7 +1976,6 @@ Bitterness ends, gathering feeling, drinking wine mad
 
 ## Peach Blossom, Drunk Writing, Part Two （桃花醉书 其二）
 
-"Peach Blossom, Drunk Writing, Part Two"
 Truly, truly I like you
 Never changed my heart, my words rush
 Never dared confess, afraid of you
@@ -2090,7 +1986,6 @@ One life, one world, only loving you
 
 ## Tears on the Bridge, Hating My Powerlessness (Untitled) （桥潸泪下恨无能（无题））
 
-"Tears on the Bridge, Hating My Powerlessness (Untitled)"
 On the bridge, tears fall, hating my powerlessness
 Neon clothes, cold water, easy to walk
 Meeting the current, wind and rain, returning to the same place
@@ -2101,7 +1996,6 @@ One difficulty, do not whiten, rest, danger once
 
 ## Heartbreak （失恋）
 
-"Heartbreak"
 Her bright lips tremble, lodging for the night
 How drunk, looking up at the starry sky
 Thinking of joy, the wrong person, begging for an echo
@@ -2112,7 +2006,6 @@ No words, in the end, mourning and wailing
 
 ## Hard to Regret （方悔难）
 
-"Hard to Regret"
 People of the world have no regret, cold
 Carrying, turning, hard to seek
 Level, level, eyes are a thousand
@@ -2127,7 +2020,6 @@ Still coming, fate lives, leaning
 
 ## The Worthy of Nine Boats, Part Six （九舟贤 其六）
 
-"The Worthy of Nine Boats, Part Six"
 Not knowing the worthy view, the most human boat
 Immortal pointing the road, trees and gathering
 Looking up at the pass, thinking, late walking in autumn
@@ -2159,7 +2051,6 @@ The crabapple is beautiful and lovely, inviting spring down.
 
 ## The Worthy of Nine Boats, Part Seven （九舟贤 其七）
 
-"The Worthy of Nine Boats, Part Seven"
 Nine dangers, riding wind, at cloud's end, spared
 Water walking, five watching, long and far
 Ten thousand earths come out, Zhang not yet flourishing
@@ -2170,7 +2061,6 @@ Rocky hill tilting, falling stones, wind scattering, proclaiming
 
 ## The Worthy of Nine Boats, Part Two （九舟贤 其二）
 
-"The Worthy of Nine Boats, Part Two"
 A dragon like nine boats watching water immortals
 Laughing at myself, leveling with my worthy friends
 Seeking again, reaching the pass, all tea and worthiness
@@ -2204,7 +2094,6 @@ Wang
 
 ## Essay "The Other Side of Life", Improvised （作文〈生命的另一面〉临场发挥）
 
-"Essay "The Other Side of Life", Improvised"
 Infinite possibilities
 Infinite dreams
 A finite life
@@ -2215,7 +2104,6 @@ Infinite poetry and distance
 
 ## Beauty of the Capital （京城丽）
 
-"Beauty of the Capital"
 Human splendor, asking of the capital
 In the forest, an old city, lamplight shy
 In the great hall, ten thousand people, actors light
@@ -2226,7 +2114,6 @@ A gentleman strokes the qin, feasting in a wine pavilion
 
 ## The Worthy of Nine Boats, Part Three （九舟贤 其三）
 
-"The Worthy of Nine Boats, Part Three"
 Boat chapters, a feast journey to the farthest south
 Feet soaked in lake water, scenery of ten thousand mountains
 Jade appears, parting, entering through the Three Gorges
@@ -2237,7 +2124,6 @@ Nine boats, sunny sky, sea and level river
 
 ## Essay "The Other Side of Life", Improvised, Part Two （作文〈生命的另一面〉临场发挥 其二）
 
-"Essay "The Other Side of Life", Improvised, Part Two"
 Four seasons turning
 Distant hometown
 The heart in my chest does not stop
@@ -2259,7 +2145,6 @@ A thousand years
 
 ## Mediocrity （庸）
 
-"Mediocrity"
 You rely on
 Mortal eyes, a common body
 A whole life sitting in a chair
@@ -2271,7 +2156,6 @@ Light, yet weight
 
 ## With This, Ah （以此为兮）
 
-"With This, Ah"
 With this, ah, sending spring back
 Level intent, beams of light, a hundred winds blow
 Friends do not return, all white and worthy
@@ -2282,7 +2166,6 @@ The sun rises in the east, parting, walking, long, long, shining
 
 ## Same Heart, Coexisting （同心共存）
 
-"Same Heart, Coexisting"
 Death not yet taken by me
 Three immortals do not buy
 One year, the wheel returns
@@ -2292,7 +2175,6 @@ One year, the wheel returns
 
 ## Spirit Beasts of Mountains and Waters （山水灵兽）
 
-"Spirit Beasts of Mountains and Waters"
 How to know the harmonious beasts; gods and spirits face the daylight, filling it.
 Red-headed, huge-bodied — that is the Kun, a beast.
 Ghost axe, nine oxen, emperors and immortal dragons.
@@ -2305,7 +2187,6 @@ Nine tails, unbewildered; fur and bone, yellow and mighty.
 
 ## Evil Invades （恶侵）
 
-"Evil Invades"
 Ugly evil human world, darkness crosses a thousand
 Turning back to change oneself, hard water mistakes the well
 Always it could be unnecessary, why indulge it
@@ -2316,7 +2197,6 @@ Only a kind heart can wake human nature again
 
 ## Divine Deer （神鹿）
 
-"Divine Deer"
 Lake water, divine deer, towering over the mountain peak
 Body light, flying full, looking up at the starry sky
 Antlers long and drifting, immortal beauty in all directions
@@ -2327,7 +2207,6 @@ Created by the heavenly god itself, in the night, quietly wounded
 
 ## Jade Plum, Spring Intent Wandering （玉李春意游）
 
-"Jade Plum, Spring Intent Wandering"
 No artist selling rest
 Turning fragrance, only how many people blow
 Human love, for what, how many people
@@ -2337,7 +2216,6 @@ Human love, for what, how many people
 
 ## Going to the Sea and Sky, Part Two （去海天 其二）
 
-"Going to the Sea and Sky, Part Two"
 Long appearing, Double Ninth full
 Holding in my heart, fierce, no return
 Returning home, entering, following a thousand
@@ -2352,7 +2230,6 @@ Ten thousand thoughts, years in the bedroom
 
 ## For Words （为言）
 
-"For Words"
 Poetry is half a life
 Talking long, bitter pines
 Going smoothly, preparing for wild wind
@@ -2363,7 +2240,6 @@ Passing through time, the same heart
 
 ## The Dream's Beauty Opens （梦美开）
 
-"The Dream's Beauty Opens"
 The dream, slightly drunk, does not open itself
 Tens of thousands come walking in
 Lake cherry, immortal beauty, flying splendid
@@ -2374,7 +2250,6 @@ The second half — fen — contention, summer arrives
 
 ## Bewitched by Profit （惑利）
 
-"Bewitched by Profit"
 Wealth cannot be replaced by friends
 Cannot be one embraced by profit
 Money is not all of a lifetime
@@ -2393,7 +2268,6 @@ The evening scene in my spare time, which I drown in, because I was not yet rest
 
 ## Forgetting the World （忘世间）
 
-"Forgetting the World"
 Level bitterness, one human world
 Half a body shows a face
 Warm home, with water, moving
@@ -2404,7 +2278,6 @@ Passing coolness, you enter the throat
 
 ## Sorrow （悲）
 
-"Sorrow"
 For me, sorrow wounds,
 A thousand years of fantasy.
 Grace in parting sorrow,
@@ -2415,7 +2288,6 @@ It could become a vast ocean.
 
 ## After Sorrow （后伤）
 
-"After Sorrow"
 Afterward, feeling sorrow, repaid, begging for an echo
 The world is not lost, a hundred million years sitting and singing
 If not a peaceful house, why not make a chapter
@@ -2426,7 +2298,6 @@ If not to gain one line, afterward, feeling sorrow
 
 ## The Worthy of Nine Boats, Part Five （九舟贤 其五）
 
-"The Worthy of Nine Boats, Part Five"
 Sending off five boats, it is zither strings
 Riding a boat, appearing again in cloud, mist, smoke
 Beautiful eaves, in the journey, counting before the fall
@@ -2470,7 +2341,6 @@ It is nature's salvation for mankind.
 
 ## Meeting and Looking Up （遇仰）
 
-"Meeting and Looking Up"
 By chance meeting beside the pass
 Red cheeks, double feeling, flourishing
 Together leaving, the middle road of people
@@ -2550,7 +2420,6 @@ Letting the cold pierce through iron clothes
 
 ## The Middle Lake （中湖）
 
-"The Middle Lake"
 A lake, beautiful, its immortal
 Blue sky facing heaviness
 Wonderful, strange, fantastical
@@ -2582,7 +2451,6 @@ Pathetic
 
 ## Untitled （无题）
 
-"Untitled"
 In the law, extinguished; going south, where
 Northern ghosts, a thousand; once flying immortals
 Among ten thousand mountains, a cloudless sky
