@@ -307,10 +307,6 @@ Sunlight falls on my body
 And I feel an abnormal cold
 Only then do I realize
 The boiling water in my hands has already lost its warmth
-I am dead
-My heart is dead
-There is no light in my eyes like before
-Extreme pain with nowhere to speak it
 Let me live as another person
 It brings a little comfort
 But the person in the mirror is too strange
